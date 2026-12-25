@@ -1,0 +1,4 @@
+import { motion } from 'framer-motion'
+export default function ProcessingOrb({ reduced }) {
+  return <div className="processing" role="status" aria-live="polite"><motion.svg viewBox="0 0 100 100" className="orb" animate={reduced ? {} : { rotate: 360 }} transition={{ duration: 9, repeat: Infinity, ease: 'linear' }}><motion.path d="M54 8c17 5 31 18 37 35 4 14-7 22-13 34-7 14-10 21-26 16-16-5-32-13-39-29C6 48 20 39 29 27 38 14 38 3 54 8Z" animate={reduced ? {} : { d: ['M54 8c17 5 31 18 37 35 4 14-7 22-13 34-7 14-10 21-26 16-16-5-32-13-39-29C6 48 20 39 29 27 38 14 38 3 54 8Z','M51 7c20 1 37 14 40 31 4 17-12 22-17 37-5 15-10 23-27 17-17-5-37-10-38-29-1-18 16-22 25-37C42 11 34 6 51 7Z','M54 8c17 5 31 18 37 35 4 14-7 22-13 34-7 14-10 21-26 16-16-5-32-13-39-29C6 48 20 39 29 27 38 14 38 3 54 8Z'] }} transition={{ duration: 3.6, repeat: Infinity, ease: 'easeInOut' }} /></motion.svg><span>Reviewing VIT records</span></div>
+}

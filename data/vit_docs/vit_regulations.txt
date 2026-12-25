@@ -1,0 +1,2546 @@
+=========================================================================
+VIT VELLORE — ULTIMATE COMPLETE RAG DATASET v5.0
+The Most Comprehensive VIT Vellore Knowledge Base
+General Info | Schools & Faculty | Campus Structure | Buildings |
+Fests | Clubs & Chapters | Shops & Amenities | Library | Health |
+Hostel Rules | Timings | Finance | Academics | Rules & Regulations
+Source: vit.ac.in + verified data | Compiled: March 2026
+Focus: VIT Vellore Campus | Optimized for RAG / Vector Search
+This dataset covers everything a new student or visitor needs to know
+about Vellore Institute of Technology, Vellore Campus.
+=========================================================================
+
+====================================================
+VIT (VELLORE INSTITUTE OF TECHNOLOGY) - RAG DATASET
+Source: vit.ac.in | Compiled for VIT Chatbot Project
+====================================================
+
+--- SECTION 1: GENERAL OVERVIEW ---
+
+Vellore Institute of Technology, commonly known as VIT, is one of India's top engineering and research universities located in Vellore, Tamil Nadu.
+
+VIT was established in 1984 as a self-financing institution called the Vellore Engineering College.
+
+VIT was established under Section 3 of the University Grants Commission (UGC) Act, 1956.
+
+The Union Ministry of Human Resources Development conferred University status on Vellore Engineering College in the year 2001.
+
+The official website of VIT is https://www.vit.ac.in.
+
+VIT was founded by Dr. G. Viswanathan, who is a former Parliamentarian and a former Minister in the Tamil Nadu Government.
+
+Dr. G. Viswanathan serves as the Founder and Chancellor of VIT University.
+
+Dr. G. Viswanathan was conferred an honorary doctorate by West Virginia University, USA, in recognition of his service to India in offering world-class education.
+
+VIT has been awarded an A++ grade by NAAC (National Assessment and Accreditation Council), Ministry of Human Resources Development (MHRD).
+
+VIT's vision is to transform the lives of students through excellence in education and research.
+
+VIT aims to provide quality higher education on par with international standards and consistently seeks and adopts innovative methods to improve the quality of higher education.
+
+The VIT campus has a cosmopolitan atmosphere with students from all corners of the globe.
+
+VIT has Memoranda of Understanding (MoUs) with various international universities, providing for the exchange of students and faculty and encouraging joint research projects.
+
+VIT has strong international partnerships with over 500 foreign universities worldwide.
+
+
+--- SECTION 2: LEADERSHIP AND ADMINISTRATION ---
+
+The Chancellor of VIT is Dr. G. Viswanathan.
+
+Dr. Sankar Viswanathan is a Vice-President of VIT.
+
+Dr. Sekar Viswanathan is a Vice-President of VIT.
+
+Dr. G.V. Selvam is a Vice-President of VIT.
+
+Dr. V. S. Kanchana Bhaaskaran is the Vice-Chancellor of VIT.
+
+Dr. Partha Sharathi Mallick is the Pro-Vice Chancellor of VIT.
+
+The Executive Director of VIT is Dr. Sandhya Pentareddy.
+
+VIT has a Dean for the School of Computer Science and Engineering (SCOPE) named Dr. N. Jaisankar.
+
+The Dean of the School of Electronics Engineering (SENSE) is Dr. Jasmin Pemeena Priyadarisini M.
+
+The Director of the Career Development Centre (CDC) is Dr. Samuel Rajkumar.
+
+The Deputy Director of the Career Development Centre (CDC) is Dr. Ramanathan K.
+
+
+--- SECTION 3: CAMPUSES ---
+
+VIT Group of Institutions has four campuses across India: VIT Vellore, VIT Chennai, VIT-AP (Andhra Pradesh), and VIT Bhopal.
+
+The main campus of VIT is located in Vellore, Tamil Nadu.
+
+VIT Chennai is an additional campus of the VIT Group.
+
+VIT-AP is located in Andhra Pradesh and is part of the VIT Group of Institutions.
+
+VIT Bhopal is located in Bhopal, Madhya Pradesh and is part of the VIT Group of Institutions.
+
+VIT Bangalore is also a part of the VIT Group of Institutions.
+
+The VIT campus is an eco-friendly campus with over 62 lakh (6.2 million) square feet of built-up space.
+
+Students can take a virtual 360-degree campus tour on the VIT website at campustour.vit.ac.in.
+
+
+--- SECTION 4: RANKINGS AND RECOGNITION ---
+
+VIT has been ranked and recognized nationally and globally by multiple prestigious ranking bodies.
+
+In the NIRF (National Institutional Ranking Framework) 2025 Rankings, VIT has been ranked in the University, Engineering, Research, and Overall categories.
+
+VIT is ranked 142nd Best Institution in the world in Engineering and Technology according to QS Subject Rankings.
+
+VIT is one among the top 2 universities in India and ranks within the 501-600 range globally as per the Shanghai ARWU (Academic Ranking of World Universities) 2024.
+
+VIT has received recognition in the QS World University Rankings 2026.
+
+VIT has received recognition in the QS Sustainability Rankings 2026.
+
+VIT has received recognition in the US News Best Global Universities Rankings 2026.
+
+VIT has received recognition in the RUR (Round University Ranking) 2025.
+
+VIT has received recognition in the Shanghai Ranking 2025.
+
+VIT has received recognition in the ARIIA Ranking by the Government of India.
+
+
+--- SECTION 5: ACADEMIC STRUCTURE AND SCHOOLS ---
+
+VIT organizes its academic programs into multiple specialized schools, each offering undergraduate, postgraduate, and research-level programs.
+
+The School of Advanced Sciences (SAS) is one of the schools at VIT Vellore.
+
+The School of Bio Sciences and Technology (SBST) is one of the schools at VIT Vellore.
+
+The School of Civil Engineering (SCE) is one of the schools at VIT Vellore.
+
+The School of Chemical Engineering (SCHEME) is one of the schools at VIT Vellore.
+
+The School of Computer Science and Engineering (SCOPE) is one of the schools at VIT Vellore.
+
+The School of Computer Science Engineering and Information Systems (SCORE) is one of the schools at VIT Vellore.
+
+The School of Electrical Engineering (SELECT) is one of the schools at VIT Vellore.
+
+The School of Electronics Engineering (SENSE) is one of the schools at VIT Vellore.
+
+The School of Healthcare Science and Engineering (SHINE) is one of the schools at VIT Vellore.
+
+The School of Mechanical Engineering (SMEC) is one of the schools at VIT Vellore.
+
+The School of Social Sciences and Languages (SSL) is one of the schools at VIT Vellore.
+
+The School of Hotel and Tourism Management (HOT) is one of the schools at VIT Vellore.
+
+The VIT School of Agricultural Innovations and Advanced Learning (VAIAL) is one of the schools at VIT Vellore.
+
+The VIT Business School (VIT BS) is one of the schools at VIT Vellore.
+
+The VIT School of Design (V-SIGN) is one of the schools at VIT Vellore.
+
+The VIT School of Media, Arts and Technology (V-SMART) is one of the schools at VIT Vellore.
+
+The School of Architecture (V-SPARC) is one of the schools at VIT Vellore.
+
+Students admitted to VIT must register in one of the schools depending on the degree or programme they wish to pursue.
+
+
+--- SECTION 6: PROGRAMMES OFFERED ---
+
+The VIT Group of Institutions offers 70 Undergraduate programmes, 58 Postgraduate programmes, 15 Integrated programmes, 2 Research programmes, and 2 M.Tech Industrial Programmes.
+
+VIT offers full-time Ph.D. programmes in Engineering, Management disciplines, Science, and Languages.
+
+VIT also offers Direct Ph.D. programmes in engineering disciplines.
+
+The undergraduate B.Tech programmes at VIT Vellore include: Biotechnology, Chemical Engineering, Civil Engineering, Computer Science and Engineering (CSE), CSE with Bioinformatics, CSE and Business Systems (in collaboration with TCS), CSE with Data Science, CSE with Artificial Intelligence and Data Engineering, CSE with Artificial Intelligence and Machine Learning, Electrical and Electronics Engineering, Electrical and Computer Science Engineering, Electronics and Communication Engineering (ECE), Electronics and Instrumentation Engineering, ECE with Biomedical Engineering, Electronics Engineering (VLSI Design and Technology), Health Science and Technology, Information Technology, Mechanical Engineering, Mechanical Engineering with Electric Vehicles, CSE with Cyber Security, and Mechanical Engineering with Smart Manufacturing.
+
+VIT also offers B.Des. (Industrial Design), B.Arch (Bachelor of Architecture), and B.Sc. (Hons.) Agriculture as undergraduate programmes.
+
+Science and Humanities undergraduate programmes at VIT include: B.Sc. in Hospitality and Hotel Administration, B.Sc. Computer Science, B.Sc. Multimedia and Animation, B.Sc. Visual Communication, B.B.A (Bachelor of Business Administration), B.Com (Bachelor of Commerce), B.Com. Business Process Services, B.Com. Banking and Capital Markets, B.Com. Financial Technology, and B.C.A (Bachelor of Computer Applications).
+
+VIT offers Integrated M.Tech programmes including: Integrated M.Tech. in Software Engineering, Integrated M.Tech. in CSE in collaboration with Virtusa, and Integrated M.Tech. in CSE with Data Science.
+
+VIT offers Integrated M.Sc. programmes including: Integrated M.Sc. Biotechnology (5 Year), Integrated M.Sc. Food Science and Technology (5 Year), Integrated M.Sc. Computational Statistics and Data Analytics (5 Year), Integrated M.Sc. Physics (5 Year), Integrated M.Sc. Chemistry (5 Year), and Integrated M.Sc. Mathematics (5 Year).
+
+The Integrated M.Sc. programmes in Physics, Chemistry, and Mathematics come with exit options after 3 years (B.Sc.) or 4 years (B.Sc. Honours).
+
+Postgraduate M.Tech programmes at VIT include: Biomedical Engineering, CAD/CAM, Construction Technology and Management, Control and Automation, IoT and Sensor Systems, Mechatronics, Power Electronics and Drives, Structural Engineering, Applied Computational Fluid Dynamics, Automotive Electronics, Automotive Engineering, Biotechnology, Electronics and Communication Engineering (Intelligent Communication Systems), Manufacturing Engineering, Computer Science and Engineering, CSE with AI and Machine Learning, CSE with Big Data Analytics, CSE with Information Security, Embedded Systems, and VLSI Design.
+
+VIT offers M.Des. (Industrial Design), M.C.A. (Master of Computer Applications), and MBA (Master of Business Administration) as postgraduate programmes.
+
+M.Sc. programmes at VIT include: Applied Microbiology, Biomedical Genetics, Biotechnology, Business Statistics, Chemistry, Data Science, and Physics.
+
+VIT also offers Master of Social Work (MSW) and M.Arch. (Master of Architecture) programmes.
+
+The Ph.D. and research programmes at VIT are offered through VITREE (VIT Research Entrance Examination).
+
+VITREE is conducted for admissions to Ph.D., Direct Ph.D., and Ph.D. Deep Tech. programmes.
+
+VIT also offers an M.Arch. programme and MSW (Master of Social Work) programme as postgraduate options.
+
+VIT has an Online Learning Institute (VITol) offering online degree programmes including MBA, M.Sc. Data Science, and MCA.
+
+
+--- SECTION 7: ADMISSIONS ---
+
+For B.Tech undergraduate admissions, students must appear in the VITEEE (VIT Engineering Entrance Examination).
+
+VITEEE is a national-level entrance exam conducted by VIT for admissions to its B.Tech programmes across all campuses.
+
+The official portal for VITEEE is https://viteee.vit.ac.in.
+
+For M.Tech postgraduate admissions, students must appear in the VITMEE (VIT Master's Entrance Examination).
+
+VITMEE is conducted for admissions to M.Tech, MCA, and M.Des. programmes.
+
+MBA admissions at VIT are done through VITBEE, CAT, XAT, or MAT scores.
+
+MBA programmes are offered across VIT Vellore, VIT Chennai, VIT-AP, and VIT Bhopal campuses.
+
+NRI and foreign students can apply for B.Tech, UG Science and Humanities, and Postgraduate programmes through dedicated NRI and Foreign admissions portals.
+
+B.Tech NRI admissions are available through the portal at admissions.vit.ac.in.
+
+International students can apply for B.Tech, UG, PG, Integrated, and Research programmes at VIT.
+
+VIT has a special scholarship programme called STARS (Support and Advancement for Rural Students) for students from rural backgrounds.
+
+VIT offers institute and government scholarships for eligible students.
+
+Students can also apply for scholarships through the Vidya Lakshmi portal.
+
+M.Sc. 2-year programmes at VIT do not require an entrance examination for admission.
+
+The admissions portal for VIT can be accessed at admissions.vit.ac.in.
+
+Certificate verification for VIT degrees can be done at the official certificate verification portal.
+
+
+--- SECTION 8: ACADEMIC FEATURES ---
+
+VIT follows a Fully Flexible Credit System (FFCS) that allows students to choose their own courses and timings.
+
+The FFCS system at VIT gives students the freedom to select courses based on their interests and schedule, promoting personalized academic paths.
+
+VIT uses VTOP (VIT Technology Online Portal) for students and parents to access academic information, marks, attendance, and more.
+
+VTOP can be accessed at vtop.vit.ac.in.
+
+VIT has an intranet accessible to students and faculty at intranet.vit.ac.in.
+
+VIT students have access to VIT Gmail provided by the institution.
+
+VIT has a library with vast collections of books, journals, and digital resources to support academic and research activities.
+
+VIT has a Teaching Learning Centre of Excellence (TLCE) to promote innovative teaching and learning practices.
+
+VIT conducts Faculty Development Programmes (FDPs) regularly to upskill its teaching staff.
+
+VIT offers Value Added Courses (VACs) in various domains such as embedded systems, VLSI, AI, IoT, robotics, fluid dynamics, and more, which students can take as electives.
+
+The Controller of Examinations (CoE) at VIT manages all examination-related activities.
+
+VIT provides academic transcripts and migration certificates to alumni through VTOP and the alumni office.
+
+WES (World Education Services) Attestation for VIT degrees is available through the official WES process.
+
+VIT follows detailed Academic Regulations that govern credit requirements, grading, and programme structure.
+
+VIT has a Capability Enhancement Scheme to help students improve in areas where they are underperforming.
+
+
+--- SECTION 9: RESEARCH ---
+
+VIT has a strong research culture with multiple research centers and facilities across its campuses.
+
+VIT has an IPR (Intellectual Property Rights) and Technology Transfer Cell to support innovation and patent filing.
+
+--- SECTION: PATENT AND IPR SUPPORT — VIT VELLORE ---
+
+VIT has an Intellectual Property Rights (IPR) and Technology Transfer Cell to support innovation, patent filing, and commercialization of research.
+
+Students and faculty at VIT can file patents for their innovations with guidance from the IPR Cell.
+
+To file a patent at VIT, the first step is to identify an innovation that is novel, non-obvious, and useful.
+
+The idea should not be publicly disclosed, published, or presented before filing the patent.
+
+Students must contact the IPR Cell at VIT to initiate the patent filing process.
+
+The IPR Cell provides guidance on documentation, prior art search, drafting, and filing procedures.
+
+Students are required to submit an Invention Disclosure Form (IDF) to the IPR Cell.
+
+The Invention Disclosure Form includes details such as title of the invention, problem being solved, description of the innovation, and list of inventors.
+
+The IPR Cell conducts or assists in performing a prior art search to check for existing similar patents.
+
+If the idea is found to be unique, the patent drafting process begins, usually with the help of a patent attorney.
+
+The patent draft includes the abstract, claims, and detailed technical description of the invention.
+
+Before filing, the patent application undergoes internal review and approval within VIT.
+
+The patent is then filed through the Indian Patent Office as either a provisional or complete specification.
+
+After filing, the patent is published and a request for examination is submitted.
+
+The patent application is examined by the patent office, and if it satisfies all criteria, the patent is granted.
+
+VIT may provide financial and technical support for patent filing for eligible students and faculty.
+
+Students are encouraged to work with faculty mentors during the patent filing process.
+
+Filing a provisional patent at an early stage is recommended to secure the idea.
+
+VIT promotes innovation and entrepreneurship through its IPR Cell and Technology Business Incubator (VIT-TBI).
+
+VIT offers sponsored research and industrial consultancy services through its research division.
+
+VIT collaborates with organizations such as AICTE, DRDO (Defence Research and Development Organisation), and other government bodies for research projects.
+
+VIT has signed a Memorandum of Understanding (MoU) with the Centre for Development of Advanced Computing (C-DAC), Thiruvananthapuram, for research in embedded systems, VLSI, and cyber forensics.
+
+VIT's Centre for Clean Environment (CCE) was awarded a grant of Rs. 72,57,600 for a two-year research project under the SPARC (Scheme for Promotion of Academic and Research Collaboration) scheme by the Ministry of Education, Government of India.
+
+VIT has a Technology Business Incubator called VIT-TBI (vittbi.com) to support student and faculty startups and innovations.
+
+VIT has a dedicated innovations portal at innovations.vit.ac.in for showcasing research and innovation activities.
+
+VIT has a Central Research Facility (CRF) at crf.vit.ac.in that provides access to advanced equipment for research.
+
+Nobel Laureate in Chemistry 2023, Dr. Moungi Bawendi, visited VIT and was honoured as a distinguished guest at the ICNAN-25 conference.
+
+VIT hosted the 3rd ICNAN-25 (International Conference on Nanomaterials) at its Vellore campus.
+
+
+--- SECTION 10: PLACEMENTS AND CAREER DEVELOPMENT ---
+
+VIT has a Career Development Centre (CDC) that handles internships and placements for students across all four campuses: Vellore, Chennai, AP, and Bhopal.
+
+The CDC at VIT has recorded 14,044 overall placement offers in recent placement seasons.
+
+VIT's placement season recorded 3,499 Dream Offers, 3,003 Super Dream Offers, 6,982 Regular Offers, 560 Marquee Offers, and 4,051 Industry Internships.
+
+The highest CTC (Cost to Company) offered at VIT placements is Rs. 1 Crore per annum.
+
+TCS (Tata Consultancy Services) set a national record by offering 4,004 placement offers to VIT students in a single placement season.
+
+VIT has been featured in the Limca Book of Records for the 12th time for its unbeatable placement records.
+
+The total number of recruiting companies at VIT is 868.
+
+Major companies that recruit from VIT include Amazon, Oracle, TCS, and many other leading corporations.
+
+The placement process at VIT is managed by the Career Development Centre under Dr. Samuel Rajkumar (Director) and Dr. Ramanathan K. (Deputy Director).
+
+VIT hosted a Diploma Hiring Drive organized by the Career Development Centre at VIT Vellore.
+
+VIT has an industry-academia partnership convention called IAPC that connects students with industry professionals.
+
+
+--- SECTION 11: CAMPUS LIFE ---
+
+VIT has a vibrant campus life with clubs, chapters, fests, and sports facilities.
+
+VIT's campus life is managed by the Office of Student Welfare in coordination with various student bodies and committees.
+
+VIT organizes two major annual cultural festivals: Riviera (cultural fest) and Gravitas (technical fest).
+
+Riviera is VIT's annual international cultural festival, known for its grand events, pro-shows, and marathon.
+
+The Riviera 2026 events included a valedictory, IKIYA event, proshow, marathon, and a press meet.
+
+VIT has a large number of student clubs and chapters covering technical, cultural, literary, and social domains.
+
+VIT has active student chapters of organizations like IEEE, ACM, SAE, and many others.
+
+VIT promotes a student council and programme representatives for student governance.
+
+VIT has a Counselling Division that supports the mental health and well-being of students.
+
+VIT has an Anti-Ragging Committee to ensure a safe and harassment-free campus environment.
+
+VIT has an Internal Complaints Committee (ICC) to address gender-related complaints and ensure a safe environment.
+
+VIT has a Student Grievance Redressal Committee (SGRC) to address student complaints.
+
+VIT has a Faculty and Staff Grievance Redressal Committee for faculty and staff concerns.
+
+VIT provides disability support services through the Service and Support for Differently-Abled Learners (SASDAL) initiative.
+
+VIT has an NSS (National Service Scheme) chapter that organizes social outreach and community service activities.
+
+VIT has a Projects Lab where students can work on innovative technical projects.
+
+
+--- SECTION 12: SPORTS ---
+
+VIT has excellent sports facilities on its campus for both indoor and outdoor sports.
+
+The campus includes facilities for cricket, football, basketball, volleyball, badminton, tennis, table tennis, and athletics.
+
+VIT encourages students to participate in sports at national and international levels.
+
+
+--- SECTION 13: HOSTELS ---
+
+VIT provides hostel accommodation for both male and female students on campus.
+
+The hostels at VIT are equipped with all basic amenities including Wi-Fi, dining halls, common rooms, and laundry facilities.
+
+VIT also has a Guest House facility available for visitors and parents.
+
+Information about hotels near VIT Vellore is available on the official website for visiting parents and guests.
+
+
+--- SECTION 14: HEALTH SERVICES ---
+
+VIT provides health services on campus to ensure the well-being of its students and staff.
+
+VIT has a health centre with medical professionals available to attend to students in need.
+
+
+--- SECTION 15: LIBRARY ---
+
+VIT has a well-stocked library with a wide range of books, journals, e-resources, and databases to support student learning and faculty research.
+
+The library at VIT provides access to online journals, digital books, and research databases.
+
+
+--- SECTION 16: INFRASTRUCTURE AND SUSTAINABILITY ---
+
+VIT has an eco-friendly green campus with over 62 lakh (6.2 million) square feet of built-up space.
+
+VIT has a True Green Project initiative aimed at promoting environmental sustainability on campus.
+
+VIT has a Committee for Sustainability Initiatives that manages the university's sustainability goals.
+
+VIT is known for its lush green campus with tree-lined roads and environmentally responsible infrastructure.
+
+VIT has solar panels and energy-saving systems installed across the campus as part of its green initiative.
+
+VIT has a community radio station that promotes communication and student activities.
+
+
+--- SECTION 17: INTERNATIONAL RELATIONS ---
+
+VIT has a dedicated International Relations (IR) division to manage its global partnerships and student exchange programmes.
+
+VIT offers the International Transfer Programme (ITP), which allows students to transfer to a partner foreign university for part of their degree.
+
+VIT offers the Semester Abroad Programme (SAP), which allows students to spend a semester at a partner university abroad.
+
+VIT has Inbound Exchange Programmes for foreign students who want to study at VIT for a semester or year.
+
+VIT has partnerships with over 500 foreign universities globally.
+
+VIT provides a platform for students and faculty to connect with international experts and collaborate on projects involving cutting-edge technologies.
+
+VIT has foreign adjunct professors associated with the university.
+
+Students from VIT who pursue research projects in foreign universities bring high quality to their work and bring esteem to India.
+
+
+--- SECTION 18: ONLINE EDUCATION ---
+
+VIT has an Online Learning Institute called VITol that offers online degree programmes.
+
+VITol offers online MBA, M.Sc. Data Science, and MCA degree programmes.
+
+The VITol portal can be accessed at vitonline.in.
+
+
+--- SECTION 19: IMPORTANT COMMITTEES AND CELLS ---
+
+VIT has an Internal Quality Assurance Cell (IQAC) that monitors and improves academic quality across the institution.
+
+VIT has an Equal Opportunity Cell to ensure fair treatment for all students regardless of background.
+
+VIT has an SC/ST Cell to support students from Scheduled Caste and Scheduled Tribe communities.
+
+VIT has a Mentoring Committee for Higher Studies to guide students who wish to pursue higher education after graduation.
+
+VIT has a Committee for Ensuring Equity, Diversity, and Inclusivity.
+
+VIT has a Committee for Sustainability Initiatives focused on environment and sustainability.
+
+VIT has a National Service Scheme (NSS) unit for community service and social outreach activities.
+
+
+--- SECTION 20: CONTACT AND ONLINE PORTALS ---
+
+The official VIT website is https://www.vit.ac.in.
+
+Students can log in to their academic portal at https://vtop.vit.ac.in.
+
+Parents can monitor their ward's academics by logging in at https://vtop.vit.ac.in.
+
+The events portal for VIT is at https://events.vit.ac.in.
+
+The alumni portal (VITAA) is at https://www.vitaa.org.
+
+The VIT Technology Business Incubator portal is at https://vittbi.com.
+
+The VIT Innovations portal is at https://innovations.vit.ac.in.
+
+The VIT blogs portal is at https://blogs.vit.ac.in.
+
+The Career Development Centre (CDC) can be contacted through the CDC contact page on the VIT website.
+
+For certificate verification, users can visit https://web.vit.ac.in/CertificateVerification/login.
+
+VIT is active on social media including Facebook, Instagram, Twitter (X), YouTube, and LinkedIn.
+
+VIT's official Facebook page is https://www.facebook.com/vituniversity.
+
+VIT's official Instagram is https://www.instagram.com/vellore_vit.
+
+VIT's official YouTube channel is https://www.youtube.com/@VITUniversityVellore.
+
+VIT's official LinkedIn page is https://www.linkedin.com/school/vellore-institute-of-technology.
+
+
+--- SECTION 21: IMPORTANT EVENTS AND COLLABORATIONS ---
+
+VIT signed an MoU with Sandisk to enhance education in hardware, AI/ML, and firmware.
+
+VIT signed an MoU with the International Skill Development Corporation (ISDC-Global) and ACCA (Association of Chartered Certified Accountants) in January 2026 to strengthen commerce education.
+
+VIT organized the ViTality 25, a 3-day Industry-Academia Conclave organized by the School of Computer Science Engineering (SCOPE) with 28 distinguished speakers from leading firms.
+
+VIT hosted the GCMM2025 inaugural function organized by SMEC (School of Mechanical Engineering).
+
+VIT regularly conducts international conferences such as ICNAN (International Conference on Nanomaterials and Nanoscience), NEleX (Next Generation Electronics Conference), and BioMET (Biomaterials, Bioengineering, and Biotheranostics Conference).
+
+VIT has collaborated with C-DAC Thiruvananthapuram for research in embedded systems, VLSI, and cyber forensics.
+
+VIT celebrated Pongal, Republic Day, Thiruvalluvar Day, MGR Birthday, and other national events on campus with traditional grandeur.
+
+VIT's Founder and Chancellor, Dr. G. Viswanathan, received the Lifetime Achievement Award from TiECON Chennai.
+
+VIT observed International Women's Day 2026 with a celebration that hosted prominent leaders.
+
+VIT regularly conducts blood donation camps and community outreach programmes as part of its social responsibility initiatives.
+
+
+--- SECTION 22: FAKE WEBSITE WARNING ---
+
+VIT officially warns students and parents to beware of fraudulent calls, emails, SMS, WhatsApp, and social media messages claiming direct admission to the VIT Group of Institutions.
+
+The only authentic source for VIT admissions is the official website https://www.vit.ac.in.
+
+VIT does not conduct direct admissions outside of the official VITEEE, VITMEE, VITREE, and other official entrance processes.
+
+Students are advised not to trust fake websites that misuse the VITEEE or VIT name for fraudulent purposes.
+
+====================================================
+END OF VIT RAG DATASET
+Source: vit.ac.in | Data compiled: March 2026
+====================================================
+=========================================================================
+VIT (VELLORE INSTITUTE OF TECHNOLOGY) – SCHOOLS, BRANCHES, FACULTY & DEANS
+COMPREHENSIVE RAG DATASET | Source: vit.ac.in | Compiled: March 2026
+=========================================================================
+
+NOTE: VIT does not use a traditional "HOD" system. Its academic units are called "Schools",
+each led by a Dean. Within each School, there are Departments headed by Department Heads.
+Individual faculty lists are maintained on the VTOP internal portal.
+The following data covers all 17 schools, their Deans, departments, faculty mentions from
+the official website, and other key details.
+
+=========================================================================
+SCHOOL 1: SCHOOL OF COMPUTER SCIENCE AND ENGINEERING (SCOPE)
+=========================================================================
+
+The School of Computer Science and Engineering at VIT is known by its acronym SCOPE.
+
+SCOPE was established in 2009 as a formal school, though the Department of Computer Science and Engineering at VIT was first started in 1993 to meet the demand for well-qualified computer professionals.
+
+The Dean of SCOPE is Dr. Jaisankar N, who holds the designation of Professor Higher Academic Grade and has been serving as Dean since March 2021.
+
+The contact email for the Dean of SCOPE is dean.scope@vit.ac.in.
+
+The phone number for the SCOPE Dean's office is +91 416 2202811 / 2202812.
+
+SCOPE currently has more than 16,183 students and 342 core faculty members, in addition to visiting professors, distinguished professionals from industry, eminent researchers, and teaching or research assistants.
+
+SCOPE has domain-specific laboratories, many of which are sponsored by industry leaders such as IBM, Cisco, Sun Microsystems, Red Hat, and Microsoft.
+
+SCOPE is organized into the following technical departments: Department of Analytics, Department of Computational Intelligence, Department of Database Systems, Department of Software Systems, Department of Information Security, Department of IoT, and Quantum AI.
+
+Faculty of SCOPE are organized under these department groups: Software Systems, Computational Intelligence, Database Systems, Information Security, Analytics, IoT, and Quantum AI.
+
+The SCOPE school aims to become a pioneering world-class centre of excellence in education and research through collaborative, consultative, and participatory approaches.
+
+SCOPE offers B.Tech programmes in Computer Science and Engineering including specializations in Bioinformatics, Data Science, AI and Machine Learning, AI and Data Engineering, Cyber Security, Business Systems (in collaboration with TCS).
+
+SCOPE at the postgraduate level offers M.Tech in Computer Science and Engineering (CSE), CSE with AI and Machine Learning, CSE with Big Data Analytics, and CSE with Information Security.
+
+SCOPE also offers an Integrated M.Tech in Software Engineering, Integrated M.Tech in CSE in collaboration with Virtusa, and Integrated M.Tech in CSE with Data Science.
+
+SCOPE faculty are encouraged to pursue research in areas such as Image Processing, Natural Language Processing, Machine Learning, Deep Learning, Data Mining, Cloud Computing, Cybersecurity, and more.
+
+Notable alumni of SCOPE include Mr. Suryakant Ranjan, Mr. Utkarsh Joshi, Mr. Vivek Pandyarajan, Dr. R Baskaran, and Ms. Deepa Sriram.
+
+Faculty coordinators mentioned in SCOPE include Prof. K. Govinda and Prof. K. S. Sendhil Kumar.
+
+Students from SCOPE have won at competitions such as Google Product Prodigy Event, Microsoft Imagine Cup, and Mozilla Firefox Hackathon.
+
+Mr. Hemant H Kumar, a B.Tech CSE student of SCOPE, was a two-time Asia Regional Finalist at the Microsoft Imagine Cup and was the first runner-up at Asia level in 2020.
+
+Mr. Darsh Patel, a B.Tech CSE student with specialization in Information Security from SCOPE, was one of the 16 teams invited to Google's Bangalore Headquarters for the Build for Digital India Program.
+
+=========================================================================
+SCHOOL 2: SCHOOL OF ELECTRICAL ENGINEERING (SELECT)
+=========================================================================
+
+The School of Electrical Engineering at VIT is known by its acronym SELECT.
+
+The Dean of SELECT is Dr. Kowsalya M, who holds the designation of Professor Higher Academic Grade and Dean.
+
+The contact email for the Dean of SELECT is dean.select@vit.ac.in.
+
+The phone number for the SELECT Dean's office is +91-416 220 2360 / 2361.
+
+SELECT has 96 faculty members with UG, PG, and doctoral degrees from top national and international universities.
+
+SELECT hosts 6 industry-sponsored research labs and a pre-incubation cell.
+
+SELECT has 23 (and later expanded to 25) academic labs where students learn engineering through hands-on experiments.
+
+SELECT's B.Tech Electrical and Electronics Engineering (EEE) programme is ranked 7-8 in India by QS World Rankings.
+
+SELECT's EEE programme is ranked 151-200 in the world by QS World University Rankings.
+
+The B.Tech Electrical and Electronics Engineering and B.Tech Electronics and Instrumentation Engineering programmes at SELECT are accredited by the Engineering Accreditation Commission of ABET.
+
+All UG and PG programmes of SELECT are accredited by the Institution of Engineering and Technology (IET), UK.
+
+SELECT offers the following B.Tech programmes: Electrical and Electronics Engineering, Electronics and Instrumentation Engineering, and Electrical and Computer Science Engineering.
+
+SELECT offers M.Tech programmes in Power Electronics and Drives, and Control and Automation.
+
+SELECT also offers Ph.D. and Integrated Ph.D. in Engineering.
+
+SELECT has faculty organized into the following departments: Control and Automation, Electrical Engineering, Energy and Power Electronics, and Instrumentation.
+
+SELECT has industry-sponsored advanced laboratories including: Schneider Electric HMI Lab, Danfoss Advance Drives Lab, Schneider Centre of Excellence Lab, Q-Max Testing and Calibration Lab, Smart Grid Lab, Machines Lab, Electronic Devices and Circuits Lab, Power Electronics and Drives Lab, and NxP Semiconductors Lab.
+
+Research at SELECT encompasses areas such as smart grid, electrical vehicle, health care, machine learning, power electronics, instrumentation, and optimization.
+
+SELECT conducts events such as value-added programmes, guest lectures, international conferences, academia-industrial conclaves, make-a-thons, codes and standards week, energy conservation week, and faculty development programmes.
+
+The EV Research Team of SELECT developed a super-efficient renewable energy powered E-bicycle Wireless Charger prototype that can charge an electric cycle battery without physical contact for more than 400 mm.
+
+The E-bicycle Wireless Charger was developed as doctoral research by Prof. Peter under the guidance of Prof. Dr. Elangovan, and they received patents for their work.
+
+Dr. S. Vivekanandan of SELECT received the Best Faculty Advisor Award from ISA Bangalore Section.
+
+=========================================================================
+SCHOOL 3: SCHOOL OF ELECTRONICS ENGINEERING (SENSE)
+=========================================================================
+
+The School of Electronics Engineering at VIT is known by its acronym SENSE.
+
+The Dean of SENSE is Dr. Jasmin Pemeena Priyadarisini M, who holds the designation of Professor Higher Academic Grade and Dean.
+
+The contact email for the Dean of SENSE is dean.sense@vit.ac.in.
+
+The phone number for the SENSE Dean's office is +91 9566656075 / 0416-220 2410 / 2411.
+
+SENSE was established for imparting state-of-the-art knowledge in Electronics and Communication Engineering and allied areas.
+
+The B.Tech Electronics and Communication Engineering (ECE) programme at SENSE is accredited by the Engineering Accreditation Commission of ABET.
+
+SENSE offers the following B.Tech programmes: Electronics and Communication Engineering, Electronics and Communication Engineering (Biomedical Engineering), Electronics Engineering (VLSI Design and Technology), and Electronics and Computer Engineering.
+
+SENSE offers M.Tech programmes in Automotive Electronics, Embedded Systems, and VLSI Design.
+
+SENSE also offers M.S. by Research and Ph.D. programmes.
+
+SENSE faculty are organized into the following departments: Sensor and Biomedical Technology, Micro and Nanoelectronics, Communication Engineering, and Embedded Technology.
+
+SENSE has laboratories with excellent infrastructure in the areas of Electronics, Communication, VLSI, Embedded Systems, Sensors, and Nanotechnology.
+
+Faculty at SENSE are engaged in research in fields such as: Wireless Communication and Networking, Signal Processing, Microwave Imaging, Antenna Design, MEMS and Microstructures, Free Space Optical Communication, Robotics and Automation, Computer Vision and Machine Learning, Sensors and IoT, Chemical and Bio Sensors, Automotive Sensors, Biomedical Instrumentation, Flexible and Wearable Electronics, Heterogeneous Computing, RTOS and Embedded Systems, Analog and Digital IC Design, System Design with FPGA, and Cryptography and Reversible Data Hiding.
+
+SENSE has industry-sponsored research labs and has MoUs with foreign universities, research organizations, and industries for student and faculty exchange.
+
+SENSE faculty are actively involved in research projects funded by DRDO, ISRO (RESPOND), BRNS, and DST.
+
+SENSE has conducted about 35 training programmes, 64 workshops, and 29 faculty development programmes in the last five years.
+
+SENSE value-added courses include topics such as LTE Advanced, MANET Networks, Intel AI Student Developer Programme, Big Data Analytics, COMSOL Multiphysics, CADENCE EDA Tools, System Verilog and UVM, and FPGA Board interfacing.
+
+=========================================================================
+SCHOOL 4: SCHOOL OF MECHANICAL ENGINEERING (SMEC)
+=========================================================================
+
+The School of Mechanical Engineering at VIT is known by its acronym SMEC.
+
+SMEC is one of the premier schools of VIT and has been operating since 1984 – the very founding year of VIT.
+
+The Dean of SMEC is Dr. Kuppan P, who holds the designation of Professor Higher Academic Grade and Dean.
+
+The contact email for the Dean of SMEC is dean.smec@vit.ac.in.
+
+The phone numbers for the SMEC Dean's office are 0416-2202225 / 0416-2202224.
+
+SMEC's Mechanical and Manufacturing Engineering programme is ranked within the top 8-10 in India and top 201-250 in the world as per QS World University Rankings by Subject 2024.
+
+In Engineering and Technology, "Mechanical Engineering" specializations at SMEC are ranked within the top 501-600 in the world as per THE World University Ranking by Subject 2024.
+
+SMEC has 43 academic and research labs focused on the latest industry trends.
+
+SMEC offers B.Tech in Mechanical Engineering, B.Tech Mechanical Engineering with specialization in Automotive Engineering, B.Tech Mechanical Engineering with specialization in Electric Vehicles, and B.Tech Mechanical Engineering with specialization in Smart Manufacturing.
+
+All three of SMEC's B.Tech programmes (Mechanical Engineering, Automotive Engineering, and Energy Engineering) are accredited by the Engineering Accreditation Commission of ABET.
+
+SMEC offers M.Tech programmes in CAD/CAM, Manufacturing Engineering, Mechatronics, and Automotive Engineering.
+
+SMEC also offers Ph.D. and Integrated Ph.D. in Engineering.
+
+SMEC faculty are organized into the following departments: Manufacturing Engineering, Thermal and Energy Engineering, Automotive Engineering, and Design and Automation.
+
+SMEC has received research funding from government agencies such as DST, DRDO, MNRE, CSIR, CVRDE, CPDO, AR&DB, BRNS, ISRO, UGC, NRB, and AICTE.
+
+SMEC has been recognized by the Department of Science and Technology, Government of India, under the FIST scheme in 2003, 2010, and 2022.
+
+SMEC received institutional funding from DST under the PURSE scheme in 2021 for establishing a Centre of Excellence in Additive Manufacturing.
+
+SMEC regularly hosts the Industry-Academia Networking Conclave (IANC) to bridge the gap between industry and academia, including activities like Design-a-Thons, Hack-a-Thons, Technical Challenges, Panel Discussions, and Technical Talks.
+
+SMEC has signed many MoUs with internationally reputed academic and industry partners for co-curriculum development, internships, and semester-abroad programmes.
+
+SMEC students have won prestigious fellowships such as MITACS, DAAD-WISE, and others.
+
+SMEC also offers two distinctive undergraduate programmes exclusively as a blended learning mode for industry professionals.
+
+SMEC Adjunct Professors include: Prof. Okada Yoshitaka (University of Tokyo, Japan) – expertise in Photovoltaics; Dr. M. Jeya Chandra (Penn State University, USA) – Industrial and Manufacturing Engineering; Prof. Ndy Ekere (University of Wolverhampton, UK) – Manufacturing Materials; Dr. Andrew Orr (British Antarctic Survey, UK) – Fluid Dynamics; Dr. Raghu Echempati (Kettering University, USA) – Kinematics and Dynamics; Dr. Mahesh C. Aggarwal (Gannon University, USA) – Cooling Systems; Dr. Prashanth Konda Gokuldoss (Tallinn University of Technology, Estonia) – Additive Manufacturing; Dr. Xizhang Chen (Wenzhou University, China) – Welding Engineering; Dr. Mohammad T Khasawneh (Binghamton University, USA) – Healthcare Systems Engineering; Dr. Vikas Kumar (DRDO, India) – Mechanical and Metallurgical Characterization; Dr. Sang Won Yoon (Binghamton University, USA) – System Science; Dr. Steffen Gerhard Scholz (KIT, Germany) – Manufacturing; Dr. Abhijeet Ghadge (Cranfield University, UK) – Supply Chain; Dr. Supriyo Ganguly (Cranfield University, UK) – Aerospace and Manufacturing; Dr. Sunith Bandaru (University of Skövde, Sweden) – Machine Learning; Dr. Mikael Ericsson (University West, Sweden) – Production Technology; Dr. Eral Bele (UCL, UK) – Finite Element Analysis; Dr. Jose Arturo Garza Reyes (University of Derby, UK) – Operations Management; Dr. Hitesh D Vora (Oklahoma State University, USA) – Materials Engineering; Dr. Jose Machado (University of Minho, Portugal) – Mechanical Engineering and Mechatronics.
+
+SMEC faculty fellows include: Dr. Srinagalakshmi Nammi (SERB SIRE Fellowship – Kyushu University, Japan); Dr. Thangaraja (SERB SIRE – University of the Federal Armed Forces Munich, Germany); Dr. Deepak Kumar Biswal (SERB SIRE – University of New South Wales, Australia); Dr. Lalit Kumar Bansal (SERB SIRE – Aix-Marseille University, France); Dr. Bibin John (NAWA Ulam – Polish National Agency); Dr. VijayaLakshmi (NAWA Ulam – Polish National Agency).
+
+SMEC faculty achievements include: Dr. S. Saboor received BRICS Young Scientist award from DST; Dr. Sakthivadivel received BRICS Young Scientist award from DST; Dr. Gunji Bala Murali received the Distinguished Paper Award at IPDIMS 2022; Dr. S. Vijayalakshmi received the NAWA Ulam Fellowship; Dr. Bibin John received the NAWA Ulam Fellowship; Dr. P. Padmanathan received the Bharatheeya Vikas award.
+
+SMEC student teams include: Team UTTEJIT (Formula Imperial), Team RoverX (Space Robotics – 1st worldwide), Team VIMAANAS Inc (SAE Aero Design), Team Assailing Falcons (SAE Aero Design East), Team Albatross (SAE Aero Design Challenge), Team Kshatriya (BAJA SAE India), Team Curtiss R/C (SAE aero-modelling), Team RC Corsa (RC Nitro Racing), ASME Projects Team, Team Eco Titans (Shell Eco-marathon), Team Celerity, and VIT SAE Team RotorFPV.
+
+=========================================================================
+SCHOOL 5: SCHOOL OF ADVANCED SCIENCES (SAS)
+=========================================================================
+
+The School of Advanced Sciences at VIT is known by its acronym SAS.
+
+SAS is one of the foundational schools at VIT, covering fundamental science disciplines that support all engineering and technology programmes.
+
+SAS offers programmes in Mathematics, Physics, Chemistry, and related applied sciences.
+
+SAS offers Integrated M.Sc. programmes in Physics (5 Year), Chemistry (5 Year), and Mathematics (5 Year), with exit options after 3 years (B.Sc.) or 4 years (B.Sc. Honours).
+
+SAS also offers M.Sc. programmes in Chemistry, Physics, and Business Statistics.
+
+SAS supports the teaching of foundational science subjects like Mathematics, Physics, and Chemistry to all engineering students across VIT.
+
+SAS has dedicated departments for Mathematics, Physics, and Chemistry with research activities in areas such as Nanomaterials, Quantum Mechanics, Number Theory, Fluid Dynamics, and Applied Mathematics.
+
+SAS faculty are involved in research funded by DST, CSIR, UGC, and other national and international bodies.
+
+=========================================================================
+SCHOOL 6: SCHOOL OF BIO SCIENCES AND TECHNOLOGY (SBST)
+=========================================================================
+
+The School of Bio Sciences and Technology at VIT is known by its acronym SBST.
+
+SBST offers B.Tech in Biotechnology, B.Tech in Bioinformatics, and B.Tech in Health Science and Technology.
+
+SBST offers M.Tech in Biotechnology and M.Sc. programmes in Biotechnology, Applied Microbiology, and Biomedical Genetics.
+
+SBST also offers Ph.D. programmes in Biotechnology, Biomedical Sciences, and related areas.
+
+SBST has active research groups in Genomics, Proteomics, Drug Discovery, Environmental Biotechnology, Nanobiotechnology, and Bioinformatics.
+
+SBST has well-equipped laboratories for cell biology, molecular biology, microbiology, biochemistry, and instrumentation.
+
+SBST faculty collaborate with national and international research institutes for advanced research in life sciences.
+
+=========================================================================
+SCHOOL 7: SCHOOL OF CIVIL ENGINEERING (SCE)
+=========================================================================
+
+The School of Civil Engineering at VIT is known by its acronym SCE.
+
+SCE offers B.Tech in Civil Engineering and M.Tech in Structural Engineering, Construction Technology and Management, and Applied Computational Fluid Dynamics.
+
+SCE has research activities in areas such as Structural Engineering, Environmental Engineering, Transportation Engineering, Geotechnical Engineering, and Water Resources.
+
+SCE has laboratories for concrete technology, structural analysis, environmental engineering, surveying, and hydraulics.
+
+SCE has received research grants from agencies like DST, CSIR, and other government bodies.
+
+SCE conducts workshops, seminars, and value-added courses in areas like NDT (Non-Destructive Testing), water resources, and sustainable construction.
+
+=========================================================================
+SCHOOL 8: SCHOOL OF CHEMICAL ENGINEERING (SCHEME)
+=========================================================================
+
+The School of Chemical Engineering at VIT is known by its acronym SCHEME.
+
+SCHEME offers B.Tech in Chemical Engineering and M.Tech in relevant Chemical Engineering specializations.
+
+SCHEME has research activities in Process Engineering, Reaction Engineering, Transport Phenomena, Environmental Engineering, and Petroleum Refining.
+
+SCHEME has well-equipped laboratories for unit operations, chemical reaction engineering, thermodynamics, and mass transfer.
+
+SCHEME conducts workshops and value-added courses in areas like HPLC techniques, process simulation, and industrial safety.
+
+=========================================================================
+SCHOOL 9: SCHOOL OF COMPUTER SCIENCE ENGINEERING AND INFORMATION SYSTEMS (SCORE)
+=========================================================================
+
+The School of Computer Science Engineering and Information Systems at VIT is known by its acronym SCORE.
+
+SCORE offers B.Tech in Information Technology and other Information Systems-related programmes.
+
+SCORE also offers M.Tech and research programmes in Information Systems and related computing disciplines.
+
+SCORE is distinct from SCOPE and focuses on Information Technology and Information Systems disciplines.
+
+SCORE has labs and research centres related to data management, information security, and systems analysis.
+
+=========================================================================
+SCHOOL 10: SCHOOL OF HEALTHCARE SCIENCE AND ENGINEERING (SHINE)
+=========================================================================
+
+The School of Healthcare Science and Engineering at VIT is known by its acronym SHINE.
+
+SHINE offers B.Tech in Health Science and Technology and M.Tech in Biomedical Engineering.
+
+SHINE also offers M.Sc. in Biomedical Genetics and related biomedical programmes.
+
+SHINE focuses on the intersection of engineering, technology, and medical sciences.
+
+SHINE conducts research in areas like biomedical instrumentation, medical imaging, health informatics, and wearable health monitoring devices.
+
+SHINE has modern biomedical labs and collaborates with hospitals and healthcare institutions for clinical research.
+
+=========================================================================
+SCHOOL 11: SCHOOL OF SOCIAL SCIENCES AND LANGUAGES (SSL)
+=========================================================================
+
+The School of Social Sciences and Languages at VIT is known by its acronym SSL.
+
+SSL offers programmes in English, French, German, Hindi, Tamil, and other languages at VIT.
+
+SSL provides the social science and humanities foundation courses for all engineering and technology students across VIT.
+
+SSL has faculty experts in literature, linguistics, communication, economics, sociology, and psychology.
+
+SSL supports students in language labs, soft skills development, and communication training.
+
+SSL conducts creative writing workshops, seminars on gender studies, social outreach events, and interdisciplinary research programmes.
+
+One of the recent events at SSL included an Online Creative Writing Workshop on "Listening to Language, Crafting Expression: From Thought to Text" (March 2026).
+
+=========================================================================
+SCHOOL 12: SCHOOL OF HOTEL AND TOURISM MANAGEMENT (HOT)
+=========================================================================
+
+The School of Hotel and Tourism Management at VIT is known by its acronym HOT.
+
+HOT offers B.Sc. in Hospitality and Hotel Administration.
+
+HOT trains students in hotel operations, food and beverage management, front office management, housekeeping, and event management.
+
+HOT has tie-ups with leading hospitality industry partners and hotels for student internships.
+
+=========================================================================
+SCHOOL 13: VIT SCHOOL OF AGRICULTURAL INNOVATIONS AND ADVANCED LEARNING (VAIAL)
+=========================================================================
+
+The VIT School of Agricultural Innovations and Advanced Learning is known by its acronym VAIAL.
+
+VAIAL offers B.Sc. (Hons.) Agriculture as its primary programme.
+
+VAIAL focuses on modern agricultural practices, crop science, soil science, agronomy, and agricultural technology.
+
+VAIAL has research activities in areas like precision agriculture, sustainable farming, and food production.
+
+VAIAL collaborates with agricultural research organizations and conducts the Agri Expo event annually.
+
+VIT organized the Agri Expo 2026 at the Vellore campus, which was inaugurated and concluded with a Valedictory ceremony.
+
+=========================================================================
+SCHOOL 14: VIT BUSINESS SCHOOL (VIT BS)
+=========================================================================
+
+The VIT Business School is known by its acronym VIT BS.
+
+VIT BS offers the MBA (Master of Business Administration) programme through VITBEE, CAT, XAT, or MAT scores.
+
+MBA at VIT BS is offered across VIT Vellore, VIT Chennai, VIT-AP, and VIT Bhopal campuses.
+
+VIT BS also offers M.Sc. in Business Statistics and other management-related programmes.
+
+VIT BS also offers B.Com programmes including B.Com (General), B.Com in Business Process Services, B.Com in Banking and Capital Markets, and B.Com in Financial Technology.
+
+VIT BS also offers the BBA (Bachelor of Business Administration) programme.
+
+VIT BS has industry tie-ups and hosts guest lectures and industry interactions for management students.
+
+VIT BS participated in MoU signing with ACCA (Association of Chartered Certified Accountants) and ISDC (International Skill Development Corporation) in January 2026 to enhance commerce and finance education.
+
+=========================================================================
+SCHOOL 15: VIT SCHOOL OF DESIGN (V-SIGN)
+=========================================================================
+
+The VIT School of Design at VIT is known by its acronym V-SIGN.
+
+V-SIGN offers B.Des. (Industrial Design) and M.Des. (Industrial Design) programmes.
+
+V-SIGN focuses on product design, industrial design, user experience (UX) design, and design thinking.
+
+V-SIGN has design studios and labs equipped with tools for 3D modelling, rapid prototyping, and design visualization.
+
+=========================================================================
+SCHOOL 16: VIT SCHOOL OF MEDIA, ARTS AND TECHNOLOGY (V-SMART)
+=========================================================================
+
+The VIT School of Media, Arts and Technology is known by its acronym V-SMART.
+
+V-SMART offers B.Sc. in Multimedia and Animation, B.Sc. in Visual Communication, and other media-related programmes.
+
+V-SMART trains students in photography, videography, animation, graphic design, digital media, and film production.
+
+V-SMART has studios and labs with professional-grade media production equipment.
+
+=========================================================================
+SCHOOL 17: SCHOOL OF ARCHITECTURE (V-SPARC)
+=========================================================================
+
+The School of Architecture at VIT is known by its acronym V-SPARC.
+
+V-SPARC offers B.Arch (Bachelor of Architecture) and M.Arch (Master of Architecture) programmes.
+
+V-SPARC trains students in architectural design, urban planning, environmental design, and building technology.
+
+V-SPARC has design studios and model-making labs for architectural projects.
+
+V-SPARC students participate in design competitions and architectural symposia at national and international levels.
+
+=========================================================================
+SECTION: KEY DEANS AND CONTACTS SUMMARY TABLE
+=========================================================================
+
+The following is a summary of all Deans of schools at VIT Vellore with their contact details:
+
+SCOPE (Computer Science and Engineering) – Dean: Dr. Jaisankar N – Email: dean.scope@vit.ac.in – Phone: +91 416 2202811/2202812
+
+SELECT (Electrical Engineering) – Dean: Dr. Kowsalya M – Email: dean.select@vit.ac.in – Phone: +91-416 220 2360/2361
+
+SENSE (Electronics Engineering) – Dean: Dr. Jasmin Pemeena Priyadarisini M – Email: dean.sense@vit.ac.in – Phone: +91 9566656075 / 0416-220 2410/2411
+
+SMEC (Mechanical Engineering) – Dean: Dr. Kuppan P – Email: dean.smec@vit.ac.in – Phone: 0416-2202225 / 0416-2202224
+
+=========================================================================
+SECTION: UNIVERSITY LEADERSHIP (ABOVE SCHOOL LEVEL)
+=========================================================================
+
+The Founder and Chancellor of VIT is Dr. G. Viswanathan.
+
+The Vice-Chancellor of VIT is Dr. V. S. Kanchana Bhaaskaran.
+
+The Pro-Vice Chancellor of VIT is Dr. Partha Sharathi Mallick.
+
+The Executive Director of VIT is Dr. Sandhya Pentareddy.
+
+Vice-Presidents of VIT are Dr. Sankar Viswanathan, Dr. Sekar Viswanathan, and Dr. G.V. Selvam.
+
+Dr. Sankar Viswanathan (Vice-President of VIT) was recently conferred an honorary Doctorate award.
+
+The Director of the Career Development Centre (CDC) is Dr. Samuel Rajkumar.
+
+The Deputy Director of the CDC is Dr. Ramanathan K.
+
+The Assistant Directors of the CDC are Dr. Jayakrishnan N. and Dr. Jayakumar S.
+
+=========================================================================
+SECTION: ADJUNCT PROFESSORS AND INTERNATIONAL FACULTY (SMEC)
+=========================================================================
+
+SMEC has 26 Adjunct Professors from reputed international institutions including:
+- Prof. Okada Yoshitaka (University of Tokyo, Japan) – New Energy, Photovoltaics
+- Dr. M. Jeya Chandra (Penn State University, USA) – Industrial and Manufacturing Engineering
+- Prof. Ndy Ekere (University of Wolverhampton, UK) – Manufacturing Materials and Technology
+- Dr. Andrew Orr (British Antarctic Survey, UK) – Fluid Dynamics, Radiative Transfer
+- Dr. Raghu Echempati (Kettering University, USA) – Kinematics, Dynamics, CAE
+- Dr. Mahesh C. Aggarwal (Gannon University, USA) – Cooling Systems
+- Dr. Prof. Dato Dr. Rosli Bin Abu Bakar (Universiti Malaysia Pahang) – IC Engine Research
+- Dr. Prashanth Konda Gokuldoss (Tallinn University of Technology, Estonia) – Additive Manufacturing
+- Dr. Xizhang Chen (Wenzhou University, China) – Welding, Additive Manufacturing
+- Dr. Arvind Chandrasekaran (North Carolina A&T State University, USA) – Biomimetics, 3D Tissue Engineering
+- Dr. Mohammad T Khasawneh (Binghamton University, USA) – Healthcare Systems Engineering
+- Dr. Vikas Kumar (DRDO, Hyderabad, India) – Mechanical and Metallurgical Characterization
+- Dr. Sang Won Yoon (Binghamton University, New York, USA) – System Science and Industrial Engineering
+- Dr. Steffen Gerhard Scholz (Karlsruhe Institute of Technology, Germany) – Manufacturing
+- Dr. Abhijeet Ghadge (Cranfield University, UK) – Supply Chain Management
+- Dr. Supriyo Ganguly (Cranfield University, UK) – Aerospace, Transport and Manufacturing
+- Dr. Mohamed Emad Farragg (Glasgow Caledonian University, UK) – Sustainable Development
+- Dr. Sunith Bandaru (University of Skövde, Sweden) – Machine Learning, Evolutionary Algorithms
+- Dr. Mikael Ericsson (University West, Sweden) – Engineering and Production Technology
+- Dr. Eral Bele (University College London, UK) – Finite Element Analysis
+- Dr. Kyu-Jung Kim (California State Polytechnic University, USA)
+- Dr. Andre Danonu Lignanmateh BATAKO (Liverpool John Moores University, UK) – Manufacturing
+- Dr. Surya Prakash (University of Warwick, UK) – Manufacturing
+- Dr. Jose Arturo Garza Reyes (University of Derby, UK) – Operations Management
+- Dr. Hitesh D Vora (Oklahoma State University, USA) – Materials Engineering, Mechatronics
+- Dr. Jose Machado (University of Minho, Portugal) – Mechanical Engineering and Mechatronics
+
+=========================================================================
+SECTION: FACULTY FELLOWSHIP RECIPIENTS (SMEC)
+=========================================================================
+
+The following SMEC faculty have received international fellowships:
+
+Dr. Srinagalakshmi Nammi received the SERB International Research Experience (SIRE) Fellowship at Kyushu University, Japan, for Aerospace Structures and Structural Dynamics (June 2022, 6 months).
+
+Dr. Thangaraja received the SERB SIRE Fellowship at University of the Federal Armed Forces Munich, Germany, for Energy Conservation in Aerospace Technology (August 2022, 6 months).
+
+Dr. Deepak Kumar Biswal received the SERB SIRE Fellowship at University of New South Wales, Sydney, Australia, for Automated Manufacturing of Advanced Composites (July 2022 to October 2022, 4 months).
+
+Dr. Lalit Kumar Bansal received the SERB SIRE Fellowship at Aix-Marseille University, France (August 2022 to January 2023, 6 months).
+
+Dr. Bibin John received the NAWA Ulam Fellowship by the Polish National Agency for Academic Exchange for research in aerodynamics at Lublin University of Technology, Poland (December 2022, 6 months).
+
+Dr. VijayaLakshmi received the NAWA Ulam Fellowship by the Polish National Agency for Academic Exchange for research in biofuel at Gdansk University of Technology, Poland (December 2022, 6 months).
+
+=========================================================================
+SECTION: NOTABLE ALUMNI (BY SCHOOL)
+=========================================================================
+
+SCOPE (Computer Science) Notable Alumni:
+- Mr. Suryakant Ranjan
+- Mr. Utkarsh Joshi
+- Mr. Vivek Pandyarajan
+- Dr. R Baskaran
+- Ms. Deepa Sriram
+
+SMEC (Mechanical Engineering) Notable Alumni:
+- Mithilesh Parvataneni – Planner, Supply Demand Management, Apple Singapore (Batch 2013)
+- Mr. B. Nitish Harihar – Chairman, Narasu's Sarathy Institute of Technology (Batch 2017)
+- Shri. Abhishek Kumar Garg – Assistant Collector, Shimla (Batch 2017, UPSC AIR 456)
+- Shri. Manoj Prabhakar – Assistant Superintendent of Police, Manipur (Batch 2013, UPSC AIR 230)
+- Lieutenant Commander Nitish Chauhan – Indian Navy Logistics Officer, Mumbai (Batch 2007-2011)
+- Shri. Amol Srivastava – Sub-Divisional Officer, Mizoram (Batch 2014, UPSC AIR 83)
+- Mr. Shubham Satyam – UPSC 2021, AIR 497 (Batch 2012)
+- Mr. Aniruddh Singh – Executive Engineer, Nuclear Power Corporation of India Limited (Batch 2011)
+- Mr. Utkarsh Dwivedi – UPSC Civil Services Exam 2021, AIR 5 (Batch 2014)
+- Shri. Ravi Teja Vasamsetty – Superintendent of Police, Junagadh, Gujarat (Batch 2012, UPSC 2015)
+- Ms. Neha Benny Mathews – Industrial Engineer Co-op, Emerson Commercial and Residential Solutions (Batch 2019)
+- Mr. Brajesh Asati – Principal Researcher, TATA Steel, Jamshedpur (Batch 2011)
+- Mr. Sriharsha Polimetla – Technology Specialist, AIRBUS, Hamburg, Germany (Batch 2013)
+- Dr. Mukund J Nilakantan – Lecturer, University of Leicester, UK (Batch 2010)
+- Mr. M. Phanindra Reddy – Senior Data Scientist, Amazon, Seattle, USA (Batch 2013)
+- Mr. Sonu Poulo Jose – Senior Mechanical Engineer, Schlumberger, USA (Batch 2012)
+- Mr. Rajiv Sushanth – Founder of Revelec AutomotiEV (Batch 2012)
+- Mr. Harish Kairamkonda – Assistant Vice President, Bank of America, USA (Batch 2011)
+- Kartikey Joshi – Scientist, Institute of High Performance Computing, A*STAR, Singapore (Batch 2011)
+
+=========================================================================
+SECTION: DEPARTMENT HEADS AND FACULTY STRUCTURE (GENERAL)
+=========================================================================
+
+VIT's academic structure divides each school into departments. Each department has a designated head (Department Head or Professor In-Charge), though individual names of HODs for all departments are primarily listed on the internal VTOP portal and are not all publicly visible on the main website.
+
+The faculty across all schools are classified into grades such as: Professor (Senior Grade), Professor (Higher Academic Grade), Associate Professor, Assistant Professor (Senior Grade), and Assistant Professor.
+
+Faculty are published on the official VIT website under each school's "Academic Faculties" section. The faculty listings per department are accessible under links like: /school/allfaculty/[school-code]/[department-name].
+
+For example:
+- SCOPE faculty by department: vit.ac.in/school/allfaculty/scope/software-systems (etc.)
+- SENSE faculty by department: vit.ac.in/school/allfaculty/sense/sensor-and-biomedical-technology (etc.)
+- SMEC faculty by department: vit.ac.in/school/allfaculty/smec/manufacturing-engineering (etc.)
+- SELECT faculty by department: vit.ac.in/department-of-control-automation-select-faculty (etc.)
+
+Due to robots.txt restrictions, the detailed individual faculty listing pages are not directly fetchable, but all faculty information is available for students through the VTOP portal.
+
+=========================================================================
+SECTION: ACCREDITATIONS BY SCHOOL
+=========================================================================
+
+SCOPE's B.Tech Computer Science and Engineering programme – Accredited by relevant bodies.
+
+SELECT's B.Tech EEE and B.Tech EIE programmes – Accredited by Engineering Accreditation Commission of ABET (USA).
+
+SELECT's all UG and PG programmes – Accredited by Institution of Engineering and Technology (IET), UK.
+
+SENSE's B.Tech Electronics and Communication Engineering – Accredited by Engineering Accreditation Commission of ABET (USA).
+
+SMEC's B.Tech Mechanical Engineering, B.Tech Mechanical (Automotive), and B.Tech Mechanical (Energy) – All accredited by Engineering Accreditation Commission of ABET (USA).
+
+=========================================================================
+SECTION: KEY CONTACT EMAILS FOR ALL SCHOOLS
+=========================================================================
+
+dean.scope@vit.ac.in – School of Computer Science and Engineering (SCOPE)
+dean.select@vit.ac.in – School of Electrical Engineering (SELECT)
+dean.sense@vit.ac.in – School of Electronics Engineering (SENSE)
+dean.smec@vit.ac.in – School of Mechanical Engineering (SMEC)
+
+General inquiries about VIT can be directed through the contact page at vit.ac.in/contactus.
+
+The Vellore Institute of Technology is located at: Vellore – 632 014, Tamil Nadu, India.
+
+=========================================================================
+END OF VIT BRANCHES, FACULTY & DEANS RAG DATASET
+Source: vit.ac.in | Compiled: March 2026
+=========================================================================
+
+=========================================================================
+VIT VELLORE CAMPUS — DETAILED SUPPLEMENT
+Campus Structure | Buildings | Hostels | Rules & Regulations
+Source: vit.ac.in | Compiled: March 2026
+=========================================================================
+
+--- SECTION A: CAMPUS OVERVIEW — VIT VELLORE ---
+
+VIT Vellore is the main and original campus of the Vellore Institute of Technology, located in Vellore, Tamil Nadu, India – 632 014.
+
+The VIT Vellore campus is spread across a vast area of 372 acres.
+
+The total built-up space on the VIT Vellore campus is over 62 lakh (6.2 million) square feet.
+
+The VIT Vellore campus is a fully residential campus with students, faculty, and staff housed within or near the campus premises.
+
+The campus has a cosmopolitan environment with students coming from all states of India and many countries around the world.
+
+The VIT Vellore campus is well-planned with separate zones for academic blocks, hostel blocks, sports facilities, auditoriums, and amenity zones.
+
+A 360-degree virtual campus tour of VIT Vellore is available at campustour.vit.ac.in.
+
+The campus is located close to Vellore city and is accessible by road, rail, and air (nearest airport: Chennai International Airport, approximately 130 km away; nearest railway station: Katpadi Junction, approximately 5 km away).
+
+
+--- SECTION B: ACADEMIC BLOCKS — VIT VELLORE ---
+
+VIT Vellore has multiple well-planned academic blocks, each specialised for different disciplines. The major academic blocks are:
+
+1. Dr. M.G.R Block (MB) — Also referred to as the Main Building. This is one of the original and iconic academic buildings at VIT Vellore. It houses several departments and administrative offices.
+
+2. Silver Jubilee Tower (SJT) — A landmark tower building on campus, named to commemorate VIT's Silver Jubilee. It is one of the tallest and most recognised buildings at VIT Vellore and houses multiple schools and departments. The SJT block has one of the three main canteens on campus.
+
+3. Technology Tower (TT) — A modern multi-storey building housing computer labs, classrooms, and seminar halls. The Technology Tower has one of the three main canteens on campus, located near its central position on campus. Several workshops and student events are conducted in galleries within the Technology Tower, such as the Shakespeare Gallery.
+
+4. Sri M. Vishweshwaraiah Building (SMV) — Named after the legendary engineer Sir M. Visvesvaraya, this block houses engineering and science departments including labs for research and academics.
+
+5. CBMR (Centre for Biomaterials, Cellular and Molecular Theranostics) — A specialized block focused on advanced bio-related research including biomaterials and molecular theranostics.
+
+6. G.D. Naidu Block (GDN) — Named after the industrialist G.D. Naidu. This block houses departments, labs, and classrooms. The GDN Block has one of the three main canteens on campus. The stone pillar inaugurated in January 2025 to commemorate 40 years of VIT is located near the GDN Block.
+
+7. CDMM Building (Centre for Disaster Mitigation and Management) — A specialized research building focused on disaster management and mitigation sciences.
+
+8. Centre for Technical Support (CTS Block) — Manages all IT infrastructure including computing resources, network facilities, and IT policy enforcement across VIT campus.
+
+9. Library Block — The central library building of VIT Vellore housing thousands of books, journals, e-resources, and reading spaces.
+
+10. A.L. Mudaliar Block — An academic block named after Dr. A. Lakshmanaswami Mudaliar, a former Vice-Chancellor of Madras University.
+
+11. Structural Engineering Laboratory — A dedicated laboratory block for civil and structural engineering experiments and testing.
+
+12. Gandhi Block — A major academic and administrative block housing the Era Sezhiyan Auditorium (seating capacity 462). This block serves several departments and student activities.
+
+13. PRP Block — An academic block at VIT Vellore used for engineering departments and research activities.
+
+The Academic Blocks at VIT Vellore are spread efficiently across the 372-acre campus to maximize use of space while providing a comfortable academic environment.
+
+All academic blocks at VIT Vellore are equipped with smart classrooms, Wi-Fi connectivity, projectors, whiteboards, and air-conditioned seminar halls.
+
+Geo-tagged photos of all academic blocks are available on the VIT website for transparency and public access.
+
+
+--- SECTION C: AUDITORIUMS AND CONFERENCE FACILITIES — VIT VELLORE ---
+
+VIT Vellore has multiple auditoriums and conference venues to support national and international conferences, cultural events, and student programmes:
+
+1. Anna Auditorium — The largest and most iconic auditorium at VIT Vellore with a seating capacity of 1,800. It is commonly referred to as "Anna Audi" by students. It is spread over an area of 15,436 square feet with centralised air conditioning, Wi-Fi, a spectacular stage, green rooms, and excellent lighting. Anna Auditorium is located beside the volleyball and basketball courts and is used for major events, conferences, and cultural programmes.
+
+2. Dr. M. Channa Reddy Auditorium — Has a seating capacity of 469. Used for medium-scale conferences and events.
+
+3. Dr. Ambedkar Auditorium — Has a seating capacity of 198. Used for seminars and smaller-scale events.
+
+4. Kamaraj Auditorium — Has a seating capacity of 128. Used for department-level events and talks.
+
+5. Era Sezhiyan Auditorium (Gandhi Block) — Has a seating capacity of 462. Located in the Gandhi Block and used for various academic and cultural events.
+
+VIT Vellore regularly hosts national and international conferences, symposia, and workshops in these facilities.
+
+
+--- SECTION D: CANTEENS AND FOOD FACILITIES — VIT VELLORE ---
+
+VIT Vellore has three main fully-equipped multi-cuisine canteens strategically placed at three locations on campus:
+
+Canteen 1 is located at the G.D. Naidu (GDN) Block.
+Canteen 2 is located at the Silver Jubilee Tower (SJT).
+Canteen 3 is located at the Technology Tower (TT), near the centre of campus.
+
+All three canteens operate on a contract basis with external caterers and provide quality food at student-friendly prices.
+
+The canteens host a wide array of cuisines catering to students from all corners of India, providing home-style food without compromise on quality.
+
+VIT Vellore also has a popular Food Court of 600 square meters that serves both non-vegetarian and vegetarian food at reasonable prices.
+
+Night canteens in the hostel area are available from 10:30 PM to 12:30 AM.
+
+Hostel dining areas open as early as 7:00 AM.
+
+A balanced menu is prepared every month by the Student Mess and Menu Committee in consultation with hostel administrators.
+
+Fast food outlets are attached to both Men's and Women's Hostels on campus.
+
+
+--- SECTION E: SMART CLASSROOMS — VIT VELLORE ---
+
+VIT Vellore has smart classrooms equipped with projectors, whiteboards, and modern teaching aids to support interactive learning.
+
+Smart classrooms allow professors to switch between different modes of teaching, making lectures engaging and varied.
+
+The hi-tech equipment in classrooms enables faculty to deliver content using multimedia, interactive tools, and digital resources.
+
+Smart classrooms at VIT are also used for seminars and events.
+
+VIT has released a dedicated Smart Classrooms video showcasing the classroom infrastructure at the Vellore campus.
+
+
+--- SECTION F: SPORTS FACILITIES — VIT VELLORE ---
+
+VIT Vellore has sports and physical education facilities spread over a 20-acre area within the campus.
+
+The sports facilities include numerous outdoor playgrounds and indoor courts.
+
+VIT Vellore has facilities for the following sports: cricket, football, basketball, volleyball, badminton, tennis, table tennis, athletics (track and field), swimming, and more.
+
+The campus has a well-equipped air-conditioned gymnasium for students in the hostel premises.
+
+VIT considers sports as an integral part of the curriculum and encourages students to maintain physical fitness and develop a competitive spirit.
+
+VIT students participate in sports at inter-university, state, national, and international levels.
+
+The Department of Physical Education oversees all sports-related activities on the VIT Vellore campus.
+
+
+--- SECTION G: LIBRARY — VIT VELLORE ---
+
+VIT Vellore has a central library building housing a vast collection of books, research journals, e-resources, and databases.
+
+The library provides access to both physical books and digital academic resources including online journals, e-books, and research databases.
+
+The library supports academic and research activities of students, faculty, and research scholars at VIT Vellore.
+
+Library photos are available on the VIT Vellore website for public reference.
+
+
+--- SECTION H: IT INFRASTRUCTURE — VIT VELLORE ---
+
+The Centre for Technical Support (CTS) at VIT Vellore maintains the IT infrastructure and enforces computing and network usage policies across the campus.
+
+The IT policy at VIT applies to all resources administered by Library, Computer Laboratories, Administrative Offices, Hostels, and Guest Houses wherever network facilities are provided.
+
+All faculty, students, staff, authorized visitors, and visiting faculty must comply with VIT's IT usage guidelines.
+
+Violations of the IT policy may result in disciplinary action by the institution.
+
+VIT Vellore campus has campus-wide Wi-Fi connectivity in hostels, academic blocks, and common areas.
+
+The VTOP portal (vtop.vit.ac.in) is the primary student and faculty academic management portal used for timetables, marks, attendance, fee payments, and more.
+
+
+--- SECTION I: SUSTAINABILITY AND GREEN CAMPUS — VIT VELLORE ---
+
+VIT Vellore has Solar PV panels installed on rooftops across the campus buildings with a total capacity of 2.813 kWp (kilowatt-peak).
+
+The solar panels at VIT Vellore generate approximately 4,00,000 units of power per month on average.
+
+VIT Vellore has campus-wide rainwater harvesting through broad coverage of lined canals. Rainwater collected is conveyed to harvesting pits and utilized during lean periods.
+
+VIT Vellore uses water-efficient taps with sensor and pressing types for wash basins and urinal basins to minimize water wastage.
+
+VIT Vellore has a solid waste management system with colour-coded dustbins on every floor and in common areas.
+
+Types of waste managed at VIT include: Biodegradable Waste, Non-Biodegradable Waste including Plastic Wastes, Chemical Wastes, Hazardous Wastes, Biomedical Wastes, and E-waste.
+
+All organic biodegradable waste from VIT Vellore is sent to a vermi-compost unit and converted into manure for plants and agriculture land on campus.
+
+Non-Biodegradable wastes at VIT are segregated at source and disposed in compliance with the Solid Waste Management Rules 2016 and other applicable Waste Management Rules.
+
+VIT Vellore has sprinklers and extensive greenery throughout the campus.
+
+VIT Vellore has a True Green Project initiative aimed at enhancing environmental sustainability on campus.
+
+VIT Vellore has a Committee for Sustainability Initiatives that actively manages environmental goals across the campus.
+
+
+--- SECTION J: HOSTEL FACILITIES — VIT VELLORE ---
+
+VIT Vellore campus has a total of 32 hostel blocks — 21 are Men's Hostel blocks and 11 are Ladies Hostel blocks.
+
+The hostel blocks at VIT Vellore in total cater to over 30,000 residents every year.
+
+The total number of students residing in hostels at VIT Vellore is 21,936.
+
+The total number of toilets in VIT Vellore hostels is 3,372.
+
+Separate toilets for differently-abled students are provided in both Men's and Ladies Hostels as well as in the Administration Block.
+
+VIT Vellore hostels provide both AC (Air-Conditioned) and Non-AC single and shared bed room options.
+
+Each hostel room at VIT Vellore is equipped with ergonomically designed furniture including a cot, chair, study table, study lamp, bookshelf, and a cupboard.
+
+Hostel amenities at VIT Vellore include: well-equipped air-conditioned gymnasium, indoor and outdoor sports facilities, study dormitories, first-aid centre, swimming pool, mechanized laundry, pharmacy, Wi-Fi, general stores, tailoring unit, driving classes, food outlets, photocopy facilities, a beauty salon, and visitor halls within hostel premises.
+
+VIT Vellore hostels have round-the-clock security personnel to ensure a safe environment for residents.
+
+Block supervisors, student counsellors, cleaning supervisors, security guards, and maintenance staff are available at all times in the hostels.
+
+Security guards are available to chaperone students safely to and from the campus to the nearest railway station and bus stops for late-night and early-morning travel.
+
+VIT Vellore hostels have 24-hour water and power supply with standby captive generators.
+
+Hostel review committee meetings are conducted once every 15 days to address student queries and update them on service improvements.
+
+Students are given the privilege to give suggestions to improve hostel facilities.
+
+Diverse events are periodically organised within the hostels including weekend movie screenings, DJ nights, cultural and sports competitive events, visits to old age homes and children's homes, self-defence workshops, and special lectures.
+
+
+--- SECTION J1: MEN'S HOSTEL ADMINISTRATION — VIT VELLORE ---
+
+The Director of Men's Hostel is Dr. Mohanasundaram R. Email: director.mh@vit.ac.in. Phone: 0416-220 2520.
+
+The Chief Warden of Men's Hostel is Dr. Sathiavelu A. Email: cw.mh@vit.ac.in. Phone: 0416-220 2521.
+
+Associate Chief Wardens of Men's Hostel are Dr. Dinesh Kumar S (Email: acw.mh@vit.ac.in, Phone: 0416-220 2522) and Dr. Hemadri Reddy Reganti (Email: acw1.mh@vit.ac.in, Phone: 0416-220 2522).
+
+Warden – Discipline: Dr. Balamurugan J. Email: warden.discipline@vit.ac.in. Phone: 0416-220 2530.
+
+Warden – Attendance: Dr. Senthilnathan P. Email: warden.attendance@vit.ac.in. Phone: 0416-220 2530.
+
+Warden – Food: Dr. Calaivanane R. Email: warden.food@vit.ac.in. Phone: 0416-220 2530.
+
+Warden – NRI and Foreign: Dr. Viswanathan A. Email: warden.nri@vit.ac.in. Phone: 0416-220 2530.
+
+Warden – Events: Dr. Karthikeyan J. Email: warden.events@vit.ac.in. Phone: 0416-220 2530.
+
+Administrative Officer of Men's Hostel: Mr. Kumaravel P. Email: ao.mh@vit.ac.in. Phone: 0416-220 2528.
+
+Section Supervisor of Men's Hostel: Mr. Arasu R. Email: rarasu@vit.ac.in. Phone: 0416-220 2523.
+
+Assistant Manager – Food: Mr. D. Varadharajan. Email: asstmanager.food@vit.ac.in. Phone: 0416-220 2528.
+
+Assistant Managers: Mr. Bhoobalan K (Email: asstmanager1.mh@vit.ac.in, Phone: 0416-220 2526) and Mr. Chidambaram N (Email: asstmanager2.mh@vit.ac.in, Phone: 0416-220 2525).
+
+Men's Hostel main contact numbers: +91 416 220 2527 / 2524.
+
+Men's Hostel Grievance emails: director.mh@vit.ac.in and cw.mh@vit.ac.in.
+
+
+--- SECTION J2: MEN'S HOSTEL BLOCKS — VIT VELLORE ---
+
+Each Men's Hostel block at VIT Vellore is named after a famous scientist, leader, or personality:
+
+MH A Block — Albert Einstein. Phone: 0416 220 2531. Email: mhablock@vit.ac.in.
+MH B Block — Swami Vivekananda. Phone: 0416 220 2532. Email: mhbblock@vit.ac.in.
+MH B Annex Block — Swami Vivekananda B Annex. Phone: 0416 220 2533. Email: mhbannex@vit.ac.in.
+MH C Block — Rabindranath Tagore. Phone: 0416 220 2534. Email: mhcblock@vit.ac.in.
+MH D Block — Nelson Mandela. Phone: 0416 220 2535. Email: mhdblock@vit.ac.in.
+MH D Annex Block — Nelson Mandela D Annex. Phone: 0416 220 2536. Email: mhdannex@vit.ac.in.
+MH E Block — Sir C.V. Raman. Phone: 0416 220 2537. Email: mheblock@vit.ac.in.
+MH F Block — Ramanujam. Phone: 0416 220 2538. Email: mhfblock@vit.ac.in.
+MH G Block — Socrates. Phone: 0416 220 2539. Email: mhgblock@vit.ac.in.
+MH H Block — John F Kennedy. Phone: 0416 220 2540. Email: mhhblock@vit.ac.in.
+MH J Block — John F Kennedy. Phone: 0416 220 2541. Email: mhjblock@vit.ac.in.
+MH J Annex Block — John F Kennedy J Annex. Phone: 0416 220 2563. Email: mhjannexblock@vit.ac.in.
+MH K Block — Dr. Sarvepalli Radhakrishnan. Phone: 0416 220 2542. Email: mhkblock@vit.ac.in.
+MH L Block — Netaji Subhas Chandra Bose. Phone: 0416 220 2543. Email: mhlblock@vit.ac.in.
+MH M Block — Quaid-E-Millat Muhammed Ismail. Phone: 0416 220 2544. Email: mhmblock@vit.ac.in.
+MH M Annex Block — Quaid-E-Millat Muhammed Ismail M Annex. Phone: 0416 220 2545. Email: mhmannexblock@vit.ac.in.
+MH N Block — Charles Darwin. Phone: 0416 220 2546. Email: mhnblock@vit.ac.in.
+MH N Annex Block — Charles Darwin N Annex. Phone: 0416 220 2564. Email: mhnannexblock@vit.ac.in.
+MH P Block — Sardar Patel. Phone: 0416 220 2547. Email: mhpblock@vit.ac.in.
+MH Q Block — Vajpayee Block. Phone: 0416 220 2548. Email: mhqblock@vit.ac.in.
+MH R Block — Muthamizh Arignar Kalaignar M. Karunanidhi. Phone: 0416 220 2549. Email: mhrblock@vit.ac.in.
+MH S Block — Abdul Kalam Block. Phone: 0416 220 2550. Email: mhsblock@vit.ac.in.
+MH T Block — Jagadish Chandra Bose Block. Phone: 0416 220 2551. Email: mhtblock@vit.ac.in.
+
+
+--- SECTION J3: LADIES HOSTEL ADMINISTRATION — VIT VELLORE ---
+
+The Director of Ladies Hostels is Dr. Nirmala G S.
+
+The Chief Warden of Ladies Hostels is Dr. Mythili S.
+
+The Associate Chief Warden of Ladies Hostels is Dr. Jagatheswari S.
+
+The Manager of Ladies Hostels is Ms. Esther Jhansi Rani M S.
+
+Assistant Managers of Ladies Hostels are Dr. K. Saranya and Ms. S. Dhanam.
+
+Section Supervisor of Ladies Hostels is Ms. G. Subbulakshmi.
+
+Transport contact for Ladies Hostels is Ms. Mythily A.
+
+Ladies Hostel office contact number: +91 416 220 2710.
+
+Ladies Hostel Grievance emails: director.lh@vit.ac.in and cw.lh@vit.ac.in.
+
+
+--- SECTION J4: LADIES HOSTEL BLOCKS — VIT VELLORE ---
+
+LH A Block — Phone: 0416 220 2669.
+LH B Block — Phone: 0416 220 2670.
+LH C Block — Phone: 0416 220 2703.
+LH D Block — Phone: 0416 220 2704.
+LH E Block — Phone: 0416 220 2705.
+LH F Block — Phone: 0416 220 2706.
+LH G Block — Phone: 0416 220 2892.
+LH H Block — Phone: 0416 220 2894.
+LH J Block — Phone: 0416 220 2896.
+RGT H Block — Phone: 0416 220 5003.
+LH GH (Annex) Block — Phone: 0416 220 2244.
+
+
+--- SECTION K: RULES AND REGULATIONS — VIT VELLORE ---
+
+VIT Vellore has a comprehensive set of rules and regulations to maintain discipline, academic standards, and a safe campus environment. Students are expected to adhere to these rules at all times.
+
+
+--- K1: ACADEMIC REGULATIONS ---
+
+VIT Vellore follows a credit-based system under the Fully Flexible Credit System (FFCS) which allows students to choose their courses and timings.
+
+Every student admitted to VIT must register courses each semester through the FFCS system on VTOP within the registration window.
+
+A minimum attendance of 75% is mandatory in each course at VIT Vellore. Students failing to meet the minimum attendance requirement may be barred from appearing in examinations.
+
+Students who fall below 75% attendance in any course will be identified and placed under the Capability Enhancement Scheme for remedial support.
+
+Marks and grades at VIT Vellore are based on a Continuous Assessment (CAT – Continuous Assessment Tests) and Final Examination pattern.
+
+VIT Vellore uses a grade point system for evaluating student performance, and the GPA (Grade Point Average) is calculated each semester.
+
+Students must maintain a minimum GPA to continue in their programme without academic probation.
+
+Academic regulations including credit requirements, GPA thresholds, and programme completion rules are detailed in the official VIT Academic Regulations document available on the website.
+
+Students are required to complete all credit requirements specified for their programme within the stipulated time frame.
+
+Students must register for courses by paying the required fees and submitting all necessary documents within deadlines.
+
+Academic malpractice including copying, use of unfair means during examinations, or plagiarism is strictly prohibited and results in disciplinary action.
+
+VIT Vellore follows a strict anti-plagiarism policy. Students are required to submit assignments and research work free of plagiarism.
+
+Students can apply for re-evaluation of answer scripts within the specified time after results are declared.
+
+Supplementary examinations are provided to students who fail in courses subject to eligibility conditions as per academic regulations.
+
+VIT Vellore provides transcripts, migration certificates, and degree certificates to students and alumni through the VTOP portal and the academic records office.
+
+Certificate verification can be done through the official VIT portal at web.vit.ac.in/CertificateVerification/login.
+
+
+--- K2: CODE OF CONDUCT — GENERAL ---
+
+VIT Vellore has an official Student Code of Conduct that all students must adhere to at all times while on campus and during VIT-related activities.
+
+The Student Code of Conduct document is available for download on the VIT official website.
+
+Students are expected to maintain discipline, respect fellow students, staff, and faculty, and uphold the values of VIT at all times.
+
+Students must wear ID cards visibly at all times while within the VIT Vellore campus.
+
+Students are expected to dress appropriately and maintain decorum in all academic and campus settings.
+
+Smoking, consumption of alcohol, and use of illegal substances are strictly prohibited anywhere within the VIT Vellore campus, including hostel premises.
+
+Possession or use of narcotics or illegal drugs on campus is a serious violation that will result in immediate disciplinary action including expulsion.
+
+Students must not engage in any activity that disrupts the academic environment or disturbs other students or faculty.
+
+Students must not damage or misuse any campus property, laboratory equipment, or infrastructure.
+
+Using mobile phones during classes without permission from faculty is not permitted.
+
+Students must maintain decorum in libraries, laboratories, classrooms, and common areas.
+
+VIT Vellore has zero tolerance for harassment, bullying, discrimination, or any form of misconduct.
+
+
+--- K3: ANTI-RAGGING RULES ---
+
+Ragging in any form is strictly prohibited at VIT Vellore as per the orders of the Supreme Court of India and UGC regulations.
+
+Ragging is defined as any act by which a senior student teases, embarrasses, humiliates, physically injures, or causes mental distress to a junior or new student in any manner.
+
+Any student found guilty of ragging at VIT Vellore faces severe punishment including suspension, expulsion from the institution, and criminal prosecution under applicable laws.
+
+VIT Vellore has an Anti-Ragging Committee that investigates complaints and takes appropriate action against offenders.
+
+Students and parents can report ragging to the Anti-Ragging Committee through the official helpline and email channels.
+
+New students must submit an anti-ragging affidavit at the time of admission as required by UGC guidelines.
+
+The national anti-ragging helpline number is 1800-180-5522 (toll-free).
+
+VIT Vellore encourages students to immediately report any ragging incidents to faculty, wardens, the Anti-Ragging Committee, or management without fear.
+
+
+--- K4: HOSTEL RULES AND REGULATIONS ---
+
+Hostel accommodation at VIT Vellore is compulsory for first-year students unless they are day scholars living with local guardians with prior approval.
+
+All hostel residents must follow the rules and regulations as specified in the Hostel Code of Conduct document provided at the time of admission.
+
+Students must return to their hostel blocks by the specified curfew timings. Violation of curfew timings without prior approved permission is a disciplinary offence.
+
+Guests are not allowed inside hostel rooms without prior written permission from hostel administration.
+
+Outsiders are not permitted to enter hostel premises without valid authorization from hostel authorities.
+
+Students must maintain cleanliness and hygiene in their rooms and common areas in the hostel.
+
+Damaging hostel furniture, fixtures, or common property is a punishable offence and students will be charged for the damage caused.
+
+The use of electrical appliances such as electric heaters, irons, or induction stoves inside hostel rooms is not permitted without prior authorization.
+
+Students must not make noise or engage in activities that disturb fellow hostel residents, especially during night hours.
+
+Students living in hostels must submit their contact details and local guardian information to hostel administration at the beginning of each academic year.
+
+Hostel affidavits (joint affidavit by student and parent/guardian) must be submitted as required at the time of hostel admission.
+
+Students may not leave campus without submitting a proper outpass request through the designated process. Outpass must be approved by the warden.
+
+Staying out of the hostel overnight without prior permission and approved outpass is a serious violation of hostel rules.
+
+Students must inform hostel authorities immediately in case of any medical emergency, injury, or illness in the hostel.
+
+
+--- K5: ATTENDANCE AND LEAVE RULES ---
+
+A minimum of 75% attendance is mandatory in every course for a student to be eligible to appear for the final examination at VIT Vellore.
+
+Medical leave may be granted subject to submission of valid medical certificates to the class advisor or counsellor. Medical leave does not exempt a student from the minimum attendance requirement.
+
+Students requiring leave for official college-related activities such as sports events, cultural fests, or inter-college competitions must obtain prior written approval from their class advisor or school administration.
+
+Attendance is tracked through the VTOP portal and students can view their real-time attendance record at any time.
+
+Parents are also provided access to attendance records through the Parent Login on VTOP.
+
+A student with attendance below 75% in a subject must appear before the faculty and school for an explanation and may face academic consequences.
+
+
+--- K6: EXAMINATION RULES ---
+
+Students must carry their valid VIT ID card and Admission Number during all examinations at VIT Vellore.
+
+Mobile phones and electronic devices (unless specifically permitted for the exam) are strictly prohibited inside examination halls.
+
+Students must report to examination venues at least 15 minutes before the scheduled start time.
+
+Late entry into examination halls beyond a certain period may be denied at the discretion of the Chief Controller of Examinations.
+
+Copying, using unfair means, impersonation, or any form of academic dishonesty during examinations will result in cancellation of the examination and further disciplinary action.
+
+Students must write their register number (not name) on all answer scripts, as per VIT examination protocol.
+
+Results are typically announced through VTOP after evaluation, and students can view their marks and grades on the portal.
+
+
+--- K7: IT USAGE POLICY ---
+
+All students, faculty, and staff using VIT Vellore's IT infrastructure must comply with the IT usage policies set by the Centre for Technical Support (CTS).
+
+Using VIT's internet or computing resources for illegal activities, hacking, distributing harmful content, or accessing prohibited websites is strictly forbidden and will lead to disciplinary action.
+
+Students must not share their VTOP or VIT intranet login credentials with others.
+
+Unauthorized access to other users' accounts or institutional databases is a serious offence.
+
+IT policy violations can result in revocation of IT access privileges and further disciplinary action.
+
+
+--- K8: INTERNAL COMPLAINTS COMMITTEE (ICC) AND GENDER POLICIES ---
+
+VIT Vellore has an Internal Complaints Committee (ICC) to address complaints of sexual harassment and gender-based misconduct as per the Prevention, Prohibition and Redressal of Sexual Harassment at Workplace Act.
+
+Any student, faculty, or staff member who faces sexual harassment within the VIT Vellore campus can lodge a complaint with the ICC.
+
+All ICC complaints are treated with strict confidentiality and are investigated impartially.
+
+VIT Vellore has a zero-tolerance policy towards sexual harassment.
+
+VIT Vellore also has a Committee for Ensuring Equity, Diversity, and Inclusivity to promote an inclusive campus environment.
+
+
+--- K9: STUDENT GRIEVANCE REDRESSAL ---
+
+VIT Vellore has a Student Grievance Redressal Committee (SGRC) to address academic and non-academic grievances of students.
+
+Students can submit grievances related to academics, hostel facilities, financial matters, or interpersonal issues through the official grievance portal or by visiting the SGRC office.
+
+All grievances are reviewed and resolved within a reasonable time period.
+
+VIT also has a Faculty and Staff Grievance Redressal Committee for faculty and staff concerns.
+
+
+--- K10: EQUAL OPPORTUNITY AND ANTI-DISCRIMINATION POLICIES ---
+
+VIT Vellore has an Equal Opportunity Cell to ensure that all students are treated fairly regardless of caste, religion, gender, region, or economic background.
+
+VIT Vellore has an SC/ST Cell that provides academic and personal support for students from Scheduled Castes and Scheduled Tribes.
+
+VIT provides disability support through the Service and Support for Differently-Abled Learners (SASDAL) initiative, ensuring accessibility and academic accommodations for differently-abled students.
+
+VIT Vellore prohibits any form of discrimination, caste-based harassment, or bias against students, faculty, or staff on campus.
+
+
+--- K11: PHYSICAL ACADEMIC POLICY ---
+
+VIT Vellore has a Physical Academic Policy governing the use and maintenance of physical academic infrastructure on campus.
+
+This policy ensures that all academic facilities including classrooms, labs, libraries, and study spaces are used appropriately and maintained in good condition.
+
+Students are responsible for the proper use and care of all physical academic facilities at VIT Vellore.
+
+
+--- K12: COUNSELLING DIVISION GUIDELINES ---
+
+VIT Vellore has a Counselling Division that provides mental health support, academic counselling, and personal guidance to students.
+
+Every student at VIT Vellore is assigned a faculty advisor who acts as a mentor and counsellor for academic and personal concerns.
+
+Students are encouraged to reach out to the Counselling Division for support with stress, anxiety, academic pressure, or any personal challenges.
+
+The Counselling Division at VIT Vellore also conducts workshops and awareness programmes on mental health, well-being, and life skills.
+
+
+--- SECTION L: MILESTONES AND NOTABLE EVENTS AT VIT VELLORE ---
+
+A Stone Pillar was inaugurated at VIT Vellore on 25th January 2025 (Republic Day) near the GDN Block by the Founder and Chancellor Dr. G. Viswanathan to commemorate 40 years of VIT's involvement in transforming lives through education.
+
+The stone pillar was planned and erected by the first four batches of Vellore Engineering College (VEC), now known as VIT.
+
+Riviera is VIT Vellore's annual international cultural festival and is one of the biggest college cultural fests in Asia.
+
+Riviera 2026 included major events such as IKIYA, proshow, marathon, valedictory ceremony, and a press meet.
+
+Gravitas is VIT Vellore's annual technical festival showcasing student innovation, robotics, coding, and technical competitions.
+
+VIT Vellore celebrated its 77th Republic Day on 26th January 2026 with grand ceremonies on campus.
+
+VIT Vellore celebrates Pongal, Thiruvalluvar Day, MGR Birthday, Tamil New Year, and other cultural and national events every year.
+
+The VITAA Day Celebration 2026 was held to celebrate the VIT Alumni Association and strengthen alumni connections.
+
+
+--- SECTION M: CAMPUS HEALTH SERVICES — VIT VELLORE ---
+
+VIT Vellore has a Health Centre on campus providing medical services to students, faculty, and staff.
+
+The Health Centre is staffed with medical professionals including doctors and nurses available during campus hours.
+
+The hostel premises have a first-aid centre for emergency medical assistance to hostel residents.
+
+A pharmacy is available within the hostel premises at VIT Vellore for easy access to medicines.
+
+Students requiring hospitalization are referred to hospitals in Vellore city, with VIT providing transportation and support.
+
+VIT Vellore conducts regular blood donation camps and health awareness programmes on campus.
+
+
+--- SECTION N: ADMINISTRATIVE OFFICES — VIT VELLORE ---
+
+VIT Vellore has multiple administrative offices to support the academic, financial, and operational needs of students and faculty.
+
+The main administrative offices are located in the Main Building (MB / Dr. M.G.R Block).
+
+The Controller of Examinations (CoE) office handles all examination-related processes including scheduling, results, re-evaluation, and certification.
+
+The Admissions Office manages all admissions-related processes for UG, PG, and Research programmes.
+
+The Finance Office handles student fee payments, receipts, scholarships, and refund processes.
+
+The International Relations Office manages collaborations, exchange programmes, and international student admissions.
+
+The Career Development Centre (CDC) Office manages placements, internships, and industry interactions.
+
+The Hostel Administration Office for Men's Hostel can be reached at 0416-220 2527 / 2524 and for Ladies Hostel at 0416-220 2710.
+
+The Guest House at VIT Vellore is available for parents, visitors, and distinguished guests visiting the campus. It can be booked through guesthouse.vit.ac.in.
+
+=========================================================================
+END OF VIT VELLORE CAMPUS SUPPLEMENT
+Source: vit.ac.in | Compiled: March 2026
+=========================================================================
+
+=========================================================================
+VIT VELLORE — FINAL COMPREHENSIVE SUPPLEMENT v4.0
+Fests | Clubs & Chapters | Shops & Amenities | Library | Health | Timings
+Finance | Academic Details | Hostel Rules | Everything for a New Student
+Source: vit.ac.in + official verified data | Compiled: March 2026
+=========================================================================
+
+=========================================================================
+SECTION P: MEGA FESTS AT VIT VELLORE
+=========================================================================
+
+--- P1: RIVIERA — INTERNATIONAL SPORTS AND CULTURAL FEST ---
+
+Riviera is the Annual International Sports and Cultural Carnival of the Vellore Institute of Technology, Vellore.
+
+Riviera was introduced by VIT's Founder and Chancellor, Dr. G. Viswanathan. The first edition of Riviera was held in 2002 and was a great success with events covering music, dance, drama, literary events, and sports competitions.
+
+Riviera is a 4-day international event typically held in February every year.
+
+Riviera consists of sports competitions, social and cultural events, talent competitions, and grand pro-shows (concerts with celebrity performers).
+
+The 2016 edition of Riviera witnessed a footfall of more than 30,000 students from over 650 colleges from across India.
+
+Riviera is primarily organised by the students of VIT Vellore.
+
+Riviera features a wide variety of competitions and events including dramatic events, literary events, musical performances, dance competitions, debate events, fine arts competitions, informal events, and sports tournaments.
+
+Riviera 2019 featured celebrity performers including Sonu Nigam, Ayushmann Khurrana, Andrea Jeremiah, Shruti Haasan, Devi Sri Prasad, DJ Shan, and the band The Local Train at the Proshows. Prominent guests included cricketer Murali Vijay, music director Ghibran, and Miss India Universe 2018 Nehal Chudasama.
+
+Riviera hosts a Proshow which is the grand concert featuring national and international artists and performers. Past Proshow performers at Riviera have included Sunidhi Chauhan, Shreya Ghoshal, Badshah, Sonu Nigam, Armaan Malik, and many others.
+
+Riviera features a marathon event that is open to participants from across the city.
+
+Riviera 2026 events included IKIYA (a flagship cultural event), the Proshow, the marathon, a valedictory ceremony, and a press meet.
+
+The official website for Riviera is riviera.vit.ac.in.
+
+Riviera has both internal events (open to VIT students only) and external events (open to students from colleges across India).
+
+External participants and teams from colleges across India and sometimes from abroad participate in Riviera every year.
+
+Riviera has a Facebook page (facebook.com/rivieraVITUniversity) with over 56,000 followers.
+
+Riviera provides students with a platform to showcase talent in technical, managerial, cultural, and sports domains.
+
+For contact related to Riviera and student events, the Office of Students' Welfare can be reached at Phone: +91-416-2202200 / 2202202 and Email: events.sw@vit.ac.in.
+
+The Office of Students' Welfare is located at #204, 2nd Floor, Vellore Institute of Technology, Vellore – 632 014.
+
+
+--- P2: GRAVITAS — ANNUAL TECHNOLOGICAL AND DESIGN CARNIVAL ---
+
+GraVITas is VIT University's Annual Technological and Design Carnival, commonly referred to as Gravitas.
+
+GraVITas is an endeavour to provide a platform to all individuals to showcase their skills and improve their innovation skills in the fields of technology, design, and engineering.
+
+GraVITas is typically held in September-October every year at VIT Vellore.
+
+The official tagline of GraVITas 2025 was "Sustainable Tomorrow, Shaped Today!"
+
+GraVITas features technology competitions, hackathons, robotics events, coding challenges, design challenges, workshops, guest lectures by industry experts, and product showcases.
+
+GraVITas is described as a premier tech and innovation fest at VIT.
+
+VIT has always been at the forefront in developing novel technologies and uses GraVITas as a platform to showcase student innovations and research.
+
+The official website for GraVITas is gravitas.vit.ac.in.
+
+GraVITas provides students with opportunities to network with professionals and industry leaders who participate as judges and speakers.
+
+GraVITas emphasises VIT's belief that education extends beyond academic excellence and includes overall development of a student.
+
+The theme of GraVITas changes each year, aligning with current global trends in technology and sustainability.
+
+
+=========================================================================
+SECTION Q: STUDENT CLUBS AND CHAPTERS — VIT VELLORE
+=========================================================================
+
+VIT Vellore has one of the largest and most diverse student club ecosystems among Indian universities.
+
+The Office of Students' Welfare at VIT Vellore manages and oversees all clubs and chapters on campus.
+
+The Office of Students' Welfare for VIT Vellore is located at #102, 1st Floor, Dr. M.G.R. Block, Vellore Institute of Technology, Vellore – 632 014. Phone: +91-416-2202202.
+
+VIT Vellore has over 100 clubs and chapters across technical, literary, social, and recreational categories.
+
+Clubs at VIT help students cultivate leadership skills, team-building abilities, event management experience, and technical expertise.
+
+The recruitment process for clubs at VIT typically involves 2 to 5 rounds which can include MCQ tests, group discussions, domain-specific tasks, and personal interviews.
+
+VIT clubs organize over 500 events per academic year including workshops, seminars, hackathons, cultural events, and competitions.
+
+More than 500 events were organized by clubs and chapters in the academic year 2023-2024.
+
+
+--- Q1: TECHNICAL CLUBS AND CHAPTERS ---
+
+The following are major technical clubs and chapters at VIT Vellore:
+
+IEEE VIT (Institute of Electrical and Electronics Engineers, VIT Student Branch) — One of the most prominent technical chapters at VIT Vellore. IEEE VIT conducts TechLoops (interactive hands-on workshops), hackathons, and technical events. Members work on projects across domains including IoT, AI/ML, embedded systems, and robotics. Official website: ieeevit.org.
+
+IEEE Computer Society VIT — The IEEE Computer Society Student Chapter at VIT Vellore focuses on computing, software development, and emerging technologies in computer science.
+
+ACM VIT (Association for Computing Machinery) — ACM is the world's largest scientific and educational computing society. The ACM student chapter at VIT Vellore provides members access to global ACM resources, research communities, and technical events.
+
+Computer Society of India (CSI) VIT — The CSI VIT Student Branch organizes workshops, technical talks, and inter-college competitions. CSI VIT has conducted the TECHEX workshop series for students.
+
+Apple Developers Group (ADG) — Established under Apple's University Program. ADG focuses on iOS app development and web app development. Conducts workshops and hackathons mentoring students in Apple development tools.
+
+SAE India (Society of Automotive Engineers) VIT — SAE VIT manages multiple technical teams including Team Kshatriya (BAJA), Team Curtiss R/C (aero-modelling), Team RC Corsa (RC Nitro Racing), Team RoverX (space robotics), and Team Vimaanas (aero design). SAE VIT participates in national and international competitions.
+
+ASME VIT (American Society of Mechanical Engineers) — ASME VIT manages the ASME Projects Team and organizes design competitions, workshops, and technical talks related to mechanical engineering.
+
+Technology and Gaming Club (TAG) — Focuses on game development, gaming culture, and modern computing. Conducts workshops on game design and development.
+
+Alpha Bio Cell — An entrepreneurship-focused club for bio-based ventures. Aims to nurture entrepreneurship skills in students interested in biotechnology.
+
+SABEST (Students Association of Bio-Engineering, Science and Technology) — Focuses on bioengineering, life sciences, and technology through group discussions and guest lectures.
+
+Archi-Tech Club — A club for students interested in architecture and design, creating a community of peers with shared interest in architectural disciplines.
+
+Solai Club (Sustainable Organic Living with Agricultural Initiatives) — Focuses on sustainable agriculture, kitchen gardening, food waste composting, and cultivation of medicinal plants. Organizes field visits and competitions on applying engineering to agriculture.
+
+The Catalyst Club — A chemistry club for students interested in understanding chemistry, promoting chemical education, and discussing current trends in chemistry.
+
+Robotics Club — Focuses on robotics design, programming, and automation. Participates in national and international robotics competitions.
+
+Cybersecurity Club — Focuses on ethical hacking, cybersecurity practices, Capture the Flag (CTF) competitions, and information security.
+
+Coding Club / Competitive Programming Club — Focuses on competitive programming, algorithms, and data structures. Organizes coding competitions and prepares students for coding interviews.
+
+Android Developers Club — Focuses on Android app development, Google technologies, and mobile development.
+
+Web Development Club — Focuses on front-end and back-end web development, frameworks, and modern web technologies.
+
+Artificial Intelligence and Machine Learning Club — Focuses on AI, ML, data science, and deep learning through projects, workshops, and competitions.
+
+Photography Club — Dedicated to the art and craft of photography. Organizes photo walks, exhibitions, and photography workshops.
+
+Astronomy Club — Focuses on space science, astrophysics, and celestial observations. Organizes stargazing sessions and science outreach events.
+
+Electronics and Circuits Club — Focuses on electronics design, circuit building, PCB design, and embedded systems.
+
+Mathematics Club — Engages students passionate about mathematics through problem solving, mathematical olympiads, and guest lectures.
+
+
+--- Q2: LITERARY CLUBS ---
+
+Debate Society / Model United Nations (MUN) Club — Organizes MUN conferences, debate competitions, extempore events, and public speaking workshops.
+
+Creative Writing Club — Encourages creative expression through fiction, poetry, non-fiction writing, and literary magazines.
+
+English Literary Club — Organizes literary events, quiz competitions, and promotes English language skills.
+
+Toastmasters Club VIT — A public speaking and leadership development organization. Helps students improve communication skills through structured speeches.
+
+Quizzing Club — Organizes quiz competitions across general knowledge, science, technology, sports, and pop culture domains.
+
+Heritage Club — Focuses on Indian culture, heritage, history, and preservation of traditions. Organizes cultural awareness events.
+
+Dravidam Tamil Literary Club (Bharathidasan Tamil Literary Club) — Promotes Tamil language, literature, and culture on campus. Organizes Tamil literary events, Thiruvalluvar Day celebrations, and classical cultural programmes.
+
+Hindi Club — Promotes Hindi language and culture through events, competitions, and cultural programmes.
+
+Languages Club — Covers foreign language learning including French, German, Spanish, Japanese, Korean, and others.
+
+
+--- Q3: SOCIAL CLUBS ---
+
+National Service Scheme (NSS) VIT — NSS conducts community service activities, blood donation camps, rural awareness drives, tree plantation activities, and social outreach programmes. NSS has an inaugural function every year on campus.
+
+Rotaract Club VIT — Part of the global Rotary International network. Organizes community service projects, youth leadership events, and social outreach programmes.
+
+ENACTUS VIT — A global entrepreneurship organization where student teams apply business and entrepreneurial principles to empower people in need. Focuses on social innovation projects.
+
+Youth Red Cross VIT — Affiliated with the Indian Red Cross Society. Conducts first aid training, blood donation camps, and disaster preparedness activities.
+
+Green Campus Club — Focuses on environmental sustainability, eco-friendly initiatives, waste management awareness, and campus greening activities.
+
+Women in Tech Club — Promotes gender diversity in STEM fields. Organizes mentorship programmes, workshops, and events encouraging women in technology.
+
+Disability Awareness Club — Raises awareness about differently-abled individuals. Works alongside the SASDAL (Service and Support for Differently-Abled Learners) initiative.
+
+Community Outreach Club — Organizes visits to orphanages, old age homes, and rural schools. Focuses on education and welfare of underprivileged communities.
+
+
+--- Q4: RECREATIONAL CLUBS ---
+
+Dance Club — One of the most active clubs at VIT. Conducts regular practice sessions and performs at Riviera and other campus events. Covers classical, folk, contemporary, and western dance styles.
+
+Music Club — Includes vocalists and instrumentalists. Organizes jam sessions, concerts, and musical performances. Members perform at college fests and cultural events.
+
+Drama Club — Focuses on theatre, street plays, and dramatic performances. Organizes workshops on acting, script writing, and stagecraft.
+
+Fine Arts Club — Focuses on painting, sketching, digital art, and visual arts. Organizes art exhibitions and competitions.
+
+Cinema Club — Organizes movie screenings, discussions, and film appreciation events. Focuses on Indian and world cinema.
+
+Gaming Club — Organizes gaming tournaments, LAN parties, and e-sports events across multiple platforms and game titles.
+
+Fitness and Yoga Club — Promotes physical wellness, yoga, meditation, and healthy lifestyles.
+
+Cooking Club — Promotes culinary arts, food culture, and cooking skills among students.
+
+Travel and Adventure Club — Organizes trekking trips, outdoor adventures, and travel experiences for members.
+
+
+--- Q5: PROFESSIONAL CHAPTERS ---
+
+ASHRAE VIT — The American Society of Heating, Refrigerating and Air-Conditioning Engineers student chapter at VIT. Organizes events related to HVAC, energy efficiency, and sustainable design.
+
+ISHRAE VIT — Indian Society of Heating, Refrigerating and Air-Conditioning Engineers student chapter. Conducts technical events related to energy and cooling technologies.
+
+SAE International — Society of Automotive Engineers. Multiple teams under SAE including BAJA, Aerodesign, and Formula Student.
+
+ASCE VIT — American Society of Civil Engineers student chapter. Organizes civil engineering competitions and events.
+
+Institution of Engineers India (IEI) VIT — A professional engineering society chapter at VIT.
+
+IETE VIT (Institution of Electronics and Telecommunication Engineers) — Organizes events related to electronics and telecommunications.
+
+ISTE VIT (Indian Society for Technical Education) — A national professional society focusing on technical education quality.
+
+The formal office for all club and chapter activities at VIT Vellore is the Office of Students' Welfare, located in the Dr. M.G.R. Block.
+
+
+=========================================================================
+SECTION R: CAMPUS SHOPS, SERVICES & AMENITIES — VIT VELLORE
+=========================================================================
+
+VIT Vellore is designed as a self-sufficient campus with all essential services available within the campus premises.
+
+--- R1: SHOPPING AND RETAIL ---
+
+V-Mart is a multipurpose shopping mall within the VIT Vellore campus. It stocks a wide variety of student essentials including mattresses, clothing, accessories, stationery, greeting cards, and daily-use items.
+
+General stores are available within the hostel premises to provide students with daily essentials without having to leave campus.
+
+A tailoring unit is available within the hostel premises for clothing alterations and basic tailoring needs.
+
+A beauty salon is available within the hostel premises for haircuts and grooming services.
+
+A photocopy and printing facility is available within the hostel and academic zones for students to print notes, assignments, and documents.
+
+A bookshop is available on campus for textbooks, reference books, and stationery.
+
+Driving classes are available within the hostel premises for students who wish to learn driving.
+
+Dance, music, and fitness classes are available within the hostel premises.
+
+
+--- R2: BANKING AND ATM ---
+
+The Indian Bank has a branch within the VIT Vellore campus providing full banking services to students, faculty, and staff.
+
+The City Union Bank also has a branch within the VIT Vellore campus.
+
+Freshers (new students) joining VIT Vellore are required to open a savings bank account either with the Indian Bank, VIT Branch or City Union Bank, VIT Branch to facilitate fee payments and transactions.
+
+There are approximately 8 ATMs within the VIT Vellore campus, ensuring 24-hour cash access for students.
+
+VIT has campus-wide banking and ATM facilities that ensure students never need to travel outside campus for basic financial services.
+
+
+--- R3: FOOD OUTLETS ---
+
+Three main multi-cuisine canteens are located at GDN Block, Silver Jubilee Tower (SJT), and Technology Tower (TT).
+
+A Food Court of approximately 600 square meters is available within the campus serving both vegetarian and non-vegetarian food.
+
+Fast food outlets are attached to both Men's and Women's Hostels.
+
+Night canteens within the hostel premises operate from 10:30 PM to 12:30 AM.
+
+Chat stalls and bakery food courts are available within the VIT Vellore campus.
+
+The hostel mess dining opens as early as 7:00 AM.
+
+Multiple food kiosks are spread across the campus and hostel premises.
+
+
+--- R4: HEALTH AND MEDICAL SERVICES ---
+
+Sri Narayani Hospital and Research Centre (SNHRC) manages the Primary Health Centre at VIT Vellore campus through a formal partnership.
+
+The Primary Health Centre at VIT Vellore is located in the Dr. A.L. Mudaliar Block within the campus.
+
+The Health Centre at VIT Vellore covers approximately 6,453 square feet on the first floor and 1,511 square feet on the ground floor of the A.L. Mudaliar Block.
+
+The Health Centre has a reception, pharmacy, 2 out-patient consultation rooms (one male and one female), an emergency room with 3 beds, and a dressing/suturing room on the ground floor.
+
+The first floor of the Health Centre has 5 specialist consultation rooms, 1 duty doctor room, 2 male and 2 female wards with 20 in-patient beds, a physiotherapy room, laboratory, and X-ray facility.
+
+The VIT Health Centre provides 24-hour (round the clock) primary healthcare services to all students, faculty, staff, and their dependents.
+
+Full-time and part-time doctors are employed at the VIT Health Centre along with staff nurses, lab and X-ray technicians, pharmacists, physiotherapists, ambulance drivers, and attendants.
+
+Specialist doctors (in various fields) are also available at the VIT Health Centre during evening hours.
+
+Sri Narayani Hospital and Research Centre (SNHRC) is located at Thirumalaikodi, approximately 9 km from Vellore city. Students requiring specialist or surgical care are referred to SNHRC.
+
+Ambulance services are available 24 hours on the VIT Vellore campus for emergency medical transport.
+
+A pharmacy is available within the hostel premises for easy access to medicines by hostel residents.
+
+VIT Vellore regularly conducts blood donation camps on campus as part of community health initiatives.
+
+
+--- R5: TRANSPORT ---
+
+VIT Vellore provides bus transport services for day scholars (students commuting from Vellore city and surrounding areas) to reach the campus comfortably.
+
+University buses transport students across all locations in and around Vellore.
+
+Shuttle cabs run all around the college campus during active hours of the day for internal campus commuting.
+
+Security guards are available to chaperone students safely to and from the campus to the nearest railway station and bus stops for late-night or early-morning travel.
+
+The nearest railway station to VIT Vellore is Katpadi Junction (also known as Vellore Katpadi), approximately 5 km from the campus.
+
+The nearest airport to VIT Vellore is Chennai International Airport, approximately 130 km away. The Vellore airport (at Bargur) is a smaller regional facility.
+
+
+--- R6: OTHER CAMPUS AMENITIES ---
+
+Swimming Pool — A swimming pool is available within the hostel premises for students.
+
+Gymnasium — An air-conditioned gymnasium is available within the hostel premises. Separate gym facilities are available for male and female students.
+
+Mechanised Laundry — A laundry service is available within the hostel premises. Hostel fee includes a fixed number of washes per year (approximately 44 washes per year as per hostel package).
+
+Solar Water Heater — Solar water heaters and water heat pumps are installed at each hostel block to supply hot water. A 160 kW heat pump and water heating systems supply approximately 1,24,000 litres per day of hot water through flat plate solar water heating systems.
+
+Visitor Halls — Visitor lounges are available within the hostel premises for parents and guardians visiting students.
+
+Guest House — A guest house is available for visiting faculty, parents, and guests. It can be booked online at guesthouse.vit.ac.in.
+
+CCTV Surveillance — The campus and hostels are covered by CCTV surveillance cameras for safety and security.
+
+24/7 Security — VIT Vellore has round-the-clock security personnel at campus gates, hostel entries, and academic blocks.
+
+Biometric Access — Students entering and exiting the campus and hostels pass through biometric systems for security tracking.
+
+Sewage Treatment Plant — VIT Vellore has a sewage treatment plant for eco-friendly waste water management.
+
+Mineral Water Plant — A mineral water plant is available to provide safe drinking water to students across campus.
+
+Wind Power — VIT executed an agreement with a wind power company for wheeling 95 lakh units of power per year, making it a leader among academic institutions in renewable power usage.
+
+Fire Safety — Fire alarms, fire extinguishers, and fire safety systems are installed across all academic and hostel buildings.
+
+Standby Power Generators — Standby generators ensure uninterrupted power supply across all academic blocks, labs, and hostels during power outages.
+
+
+=========================================================================
+SECTION S: CENTRAL LIBRARY — DETAILED INFORMATION
+=========================================================================
+
+The Central Library at VIT Vellore is a 6-storey building (excluding ground floor) spread over an area of 7,770 square meters.
+
+The VIT Vellore Central Library has more than 2,50,000 books, 18,000+ back volumes, 16,000+ e-journals, and approximately 412 print journals and magazines.
+
+The library has specialized collections in Mathematics and Sciences, Engineering and Technology, Biotechnology, Humanities, Social Sciences, and Management.
+
+The VIT Vellore library collection includes printed books, e-books, back volumes, CDs, and DVDs.
+
+The library subscribes to national and international journals in both print and electronic (e-journal) versions.
+
+The library uses Koha software for library automation.
+
+The library has implemented RFID (Radio Frequency Identification) technology with self-issue and return kiosks, WEB-OPAC (Online Public Access Catalogue), and online renewal facility.
+
+The library has a video conferencing facility for academic and research collaboration.
+
+The library provides access to NPTEL video courses, ePGPathashala, SWAYAM Programme, and other e-learning resources initiated by the Government of India.
+
+The MyLOFT (My Library On Finger Tips) mobile app is available for students to access all online databases and e-journals from their smartphones.
+
+The MyLOFT app has a Listen TTS feature that reads aloud PDF files, beneficial for differently-abled students.
+
+The library has a dedicated Braille section for visually challenged users, with Braille books in Tamil literature and basic computer applications.
+
+Two dedicated computer systems are available exclusively for visually challenged users in the library, with speakers, headphones, and NVDA (Non-Visual Desktop Access) screen reader software.
+
+The Eye Tool Win 7 software is also available in the library for the benefit of visually challenged users.
+
+The library has audio book cassettes and devices to play them for audio learning.
+
+The library is air-conditioned, protected with fire alarms, CCTV cameras, and flap barrier access control for security.
+
+The library has separate sections including: Reference Section (reading hall, discussion rooms, stack areas, competitive exam books section, print thesis area, and library OPAC), video conferencing room, digital library section, media resources section, and journal back volumes section.
+
+Library books can be issued for a period of 14 days and can be renewed for another 14 days (total 28 days per issue).
+
+The library also provides access to online databases such as MathSciNet, IEEE Xplore, EBSCO, and other major academic databases.
+
+The library timing is typically open Monday through Saturday during regular academic hours, with extended hours during examination periods.
+
+
+=========================================================================
+SECTION T: HOSTEL TIMINGS AND DETAILED RULES
+=========================================================================
+
+--- T1: CAMPUS AND HOSTEL TIMING RULES ---
+
+The campus main gate closing time is approximately 8:30 PM. Students are expected to return to campus before this time.
+
+The subway/sub-gates close approximately 30 minutes after the main gate (around 9:00 PM).
+
+The hostel in-time (curfew) for students at VIT Vellore is 9:30 PM. All students must be inside their hostel blocks by 9:30 PM.
+
+Some sources indicate that freshers (first-year students) have an earlier curfew of 9:00 PM, while senior students have a curfew of 9:30 PM.
+
+After the hostel curfew (9:30 PM), students are not permitted to exit their hostel blocks until the next morning.
+
+Hostel blocks open again for students at 5:30 AM the following morning.
+
+Night passes (also called night slips) can be applied for by students who are members of clubs, chapters, or special teams and need to stay late for club activities, lab work, or official functions. Night passes allow students to remain outside their hostel blocks (but still within campus) until 1:00 AM.
+
+Biometric systems are in place at hostel entries to track student movements. VIT uses biometric data to ensure students are within campus during curfew hours.
+
+Students wishing to go outside the campus must apply for an outpass through the hostel's official process. Outpasses must be approved by the respective warden.
+
+Students cannot leave the campus after 9:30 PM without an approved outpass.
+
+For medical emergencies or other genuine needs, the hostel warden can grant special permission for students to leave after curfew.
+
+Day scholars (students living outside campus) are not subject to hostel curfew rules, but they must exit the campus through the main gate before gate closing time.
+
+Day scholars are permitted to live outside campus only if they reside within 100 km radius of the VIT campus.
+
+Students residing beyond 100 km from the campus are required to stay in the hostel.
+
+
+--- T2: OUTPASS / LEAVE RULES ---
+
+Students can apply for outpass/leave to go home or to visit outside the campus. The outpass must be applied through the hostel portal or in writing to the block warden.
+
+For day outings (leaving and returning on the same day), students apply for a day outpass.
+
+For overnight stays outside campus (going home, etc.), students apply for a night outpass or leave pass.
+
+Outpass/leave must be approved by the warden before the student can exit campus.
+
+Students on outpass must inform their parents or local guardians and the hostel administration about their whereabouts.
+
+Missing curfew without an approved outpass or night slip is a disciplinary offence.
+
+Students arriving late to campus after curfew without prior permission face penalties including written warnings, demerits, or hostel suspension in repeated cases.
+
+Special passes for early morning departures (for travel, trains, buses leaving before 5:30 AM) can be obtained from the hostel administration in advance.
+
+
+--- T3: DETAILED HOSTEL RULES ---
+
+GENERAL HOSTEL RULES (Applicable to both Men's and Ladies Hostels):
+
+The hostel is governed by the rules framed by the North Arcot Educational and Charitable Trust, the parent body of VIT.
+
+Wastage of food in the hostel mess is strictly prohibited. Students found wasting food may be asked to vacate the hostel, as wastage causes avoidable expenditure.
+
+Smoking is strictly prohibited inside all hostel buildings and the campus.
+
+Gambling in any form including playing cards (even without money at stake) is strictly prohibited in hostel premises.
+
+Consumption of alcohol is strictly prohibited within hostel premises and the VIT Vellore campus.
+
+Use, possession, or trafficking of drugs and narcotics is strictly prohibited. Students found with drugs will not only be asked to vacate the hostel but will also be rusticated (expelled) from the university and may face criminal prosecution.
+
+Possession of any lethal weapons or any instrument likely to cause physical harm is strictly prohibited.
+
+Any student found instigating, intimidating, or threatening fellow hostel residents will be immediately asked to vacate the hostel.
+
+Students must not indulge in any form of ragging. Ragging in any form is a serious offence leading to expulsion and criminal prosecution.
+
+Damage or misuse of hostel property, furniture, or fixtures is a punishable offence. Students will be charged for damage caused.
+
+Use of electric heaters, induction stoves, irons, or other high-power electrical appliances inside hostel rooms is not permitted.
+
+Students must maintain cleanliness and hygiene in their rooms, bathrooms, and common areas.
+
+Students must not make excessive noise that disturbs fellow residents, especially during night hours.
+
+Visitors of the opposite gender are not permitted inside hostel rooms under any circumstances.
+
+Outsiders are not permitted to enter hostel premises without prior authorization from hostel authorities.
+
+Students must submit their contact details, local guardian information, and parent contact at the beginning of each academic year to hostel administration.
+
+A Hostel Joint Affidavit (signed by both student and parent/guardian) must be submitted at the time of hostel admission.
+
+Students are allocated hostel rooms through a formal room allotment process. Room selection/type is based on availability and chosen at the time of fee payment.
+
+Hostel admission fee is NON-REFUNDABLE on withdrawal after allotment, regardless of whether the student joins the hostel or not.
+
+Students are allowed to report to campus (arrive) only between 9:00 AM and 6:00 PM on the day of joining.
+
+Room types available in Men's Hostel include single-bedded, double-bedded, triple-bedded, and multi-bedded rooms (up to 6-bed sharing).
+
+Both AC (air-conditioned) and Non-AC room options are available in Men's Hostel.
+
+Ladies Hostel also offers AC and Non-AC room options.
+
+Hostel review committee meetings are held once every 15 days to address student grievances and announce service improvements.
+
+
+--- T4: HOSTEL FEE STRUCTURE (GENERAL INFO) ---
+
+Hostel fees at VIT Vellore include accommodation charges, mess/dining charges, and laundry charges.
+
+Hostel fee is separate from academic tuition fee and must be paid after tuition fee payment.
+
+The hostel fee structure differs for Indian category students and NRI/Foreign category students.
+
+Separate fee structures exist for First Year (freshers) and Senior students (2nd year onwards) in Men's Hostel.
+
+Ladies Hostel fee structures are available for both Indian category and NRI/Foreign category students.
+
+All hostel fee structures and updated fee details are available on the VIT Vellore official website under the Hostels section.
+
+Indian Bank Branch and City Union Bank Branch on campus facilitate fee payments. Students must open an account in one of these banks upon joining.
+
+The annual mess fee (for food in hostel dining halls) ranges approximately from Rs. 45,000 to Rs. 65,000 per year depending on the mess type (vegetarian, non-vegetarian, special, etc.).
+
+
+=========================================================================
+SECTION U: ACADEMICS — DETAILED INFORMATION
+=========================================================================
+
+--- U1: FFCS — FULLY FLEXIBLE CREDIT SYSTEM ---
+
+VIT Vellore pioneered the Fully Flexible Credit System (FFCS), which is unique among Indian universities and gives students the freedom to choose their own courses and timeslots.
+
+Under FFCS, students can decide which courses they want to study in a given semester and choose from multiple available timeslot options for each course.
+
+FFCS allows students to design their own timetable, choosing lectures from multiple available slots (e.g., Slot A1, B1, C1, D1, etc.) without conflicts.
+
+FFCS enables students to avoid scheduling conflicts and choose faculty members for courses where multiple faculty are teaching the same subject.
+
+The credit system at VIT assigns credits to each course based on the number of lecture hours, tutorial hours, and laboratory hours per week.
+
+Registration under FFCS happens through the VTOP portal at the beginning of each semester during designated registration windows.
+
+Students who miss the FFCS registration window may face academic consequences and will need to approach the school administration for late registration.
+
+
+--- U2: EXAMINATION SYSTEM — CAT AND FAT ---
+
+VIT Vellore follows a Continuous Assessment Test (CAT) system alongside the Final Assessment Test (FAT) for evaluating student performance.
+
+CAT 1 (Continuous Assessment Test 1) is the first mid-semester exam, typically held in weeks 4-5 of the semester.
+
+CAT 2 (Continuous Assessment Test 2) is the second mid-semester exam, typically held in weeks 8-9 of the semester.
+
+FAT (Final Assessment Test) is the final semester examination, held at the end of the semester.
+
+Total marks breakdown (typical for most courses): CAT 1 = 50 marks, CAT 2 = 50 marks, FAT = 100 marks (total 200 marks, which may be converted to a grade).
+
+Practical examinations and assignments also contribute to the overall grade.
+
+Grades at VIT are awarded on a scale from S (Outstanding) to F (Fail), with corresponding grade points used to calculate GPA.
+
+Grade S = 10 points (91-100%), Grade A = 9 points (81-90%), Grade B = 8 points (71-80%), Grade C = 7 points (61-70%), Grade D = 6 points (51-60%), Grade E = 5 points (45-50%), Grade F = Fail (below 45%).
+
+A student's CGPA (Cumulative Grade Point Average) is calculated as the weighted average of all course grades across semesters.
+
+Students who fail a course (Grade F) must repeat the course in a subsequent semester when it is offered.
+
+
+--- U3: ATTENDANCE RULES (DETAILED) ---
+
+A minimum of 75% attendance is compulsory in each course at VIT Vellore for the student to be eligible to appear in the FAT (Final Assessment Test).
+
+Students with attendance below 75% in a subject will be debarred from writing the FAT examination for that subject.
+
+Students falling below 75% attendance in any subject will be identified and placed under the Capability Enhancement Scheme (CES) for monitoring and remedial support.
+
+Medical leave does not automatically count as "present" for attendance calculation. Even with valid medical leave, a student is still marked absent for missed classes.
+
+Students requiring special attendance exemption (e.g., for representing VIT in sports or official events) must obtain prior written approval from the school Dean.
+
+Attendance is tracked electronically through the VTOP portal. Students can check their real-time attendance for each course on VTOP.
+
+Parents can also monitor their ward's attendance through the Parent Login on VTOP.
+
+
+--- U4: VALUE ADDED COURSES (VACs) ---
+
+VIT Vellore offers Value Added Courses (VACs) as optional courses beyond the regular curriculum.
+
+VACs are short-term, focused courses on specialized topics such as robotics, AI, IoT, VLSI design, embedded systems, data analytics, CFD, and many more.
+
+Students can register for VACs through VTOP and earn additional credits by completing them.
+
+VACs are typically conducted on weekends or through online modes, not interfering with regular academic schedules.
+
+Completion of a VAC earns the student a certificate from VIT.
+
+
+--- U5: ACADEMIC STRUCTURE ---
+
+The B.Tech programme at VIT Vellore is a 4-year (8-semester) programme.
+
+The academic year at VIT Vellore is divided into two semesters: Semester 1 (July/August to November/December) and Semester 2 (January to May/June).
+
+Each semester is typically 15-16 weeks long including examination weeks.
+
+Students must complete all credit requirements including foundation courses, core courses, elective courses, laboratory courses, and project courses within the stipulated duration.
+
+The final year of B.Tech includes a major project (also called capstone project or thesis) that students work on over the 7th and 8th semesters.
+
+VIT Vellore also offers Winter Semester (December-January) for select courses, allowing students to clear backlogs or take additional courses.
+
+
+--- U6: SEMESTER TIMETABLE AND SLOT SYSTEM ---
+
+VIT Vellore follows a slot-based timetable system. The day is divided into multiple time slots (e.g., 8:00 AM to 8:50 AM, 9:00 AM to 9:50 AM, etc.).
+
+Slots are designated as Theory Slots (A1, B1, C1, D1, etc.) and Lab Slots (L1, L2, L3, etc.).
+
+Each course is assigned to specific slots. Theory courses are typically 3-4 credits (3-4 lecture hours per week) and laboratory courses are 1-2 credits.
+
+Classes at VIT Vellore typically run from 8:00 AM to 5:00 PM or 6:00 PM on weekdays, with some slots extending to 7:00 PM for lab sessions.
+
+Saturday classes are also held at VIT Vellore in some semesters.
+
+
+=========================================================================
+SECTION V: FINANCE AND FEE PAYMENT
+=========================================================================
+
+VIT Vellore has a structured fee payment system managed through the VTOP portal and the Finance Office.
+
+Tuition fees must be paid before the semester begins, within the fee payment deadline specified by VIT.
+
+Students who do not pay fees on time may face late fees, academic holds, or may not be allowed to register for courses.
+
+Hostel fees are paid separately after tuition fee payment, through the hostel admission portal.
+
+Fee payment can be done through the VTOP portal using net banking, debit cards, credit cards, or demand drafts.
+
+The Indian Bank Branch and City Union Bank Branch within the VIT campus assist students with fee-related bank transactions.
+
+VIT Vellore offers scholarships for meritorious and economically disadvantaged students through the Institute Scholarship Programme.
+
+Government scholarships (post-matric scholarships for SC/ST/OBC students) can also be applied for at VIT through the Vidya Lakshmi portal and other government portals.
+
+VIT has a dedicated STARS (Support and Advancement for Rural Students) scholarship programme for students from rural backgrounds.
+
+Students can also avail education loans from the Indian Bank Branch on campus with simplified documentation processes for VIT students.
+
+Fee receipts and financial statements are available through the Finance Office and the VTOP portal.
+
+Refund of hostel fee is not available once the room has been allotted, even if the student does not join the hostel.
+
+For academic fee refunds in case of withdrawal, students must follow the UGC refund policy guidelines and apply within the stipulated period.
+
+
+=========================================================================
+SECTION W: CAMPUS LOCATION AND NEARBY INFORMATION
+=========================================================================
+
+VIT Vellore is located in Vellore, Tamil Nadu – 632 014, India.
+
+Vellore is known for several historic and religious landmarks including Vellore Fort (a 16th-century fort with a museum), Jalakandeswarar Temple, Vellore Christian Medical College (CMC) Hospital (one of Asia's best hospitals), and the Golden Temple at Sripuram.
+
+The Sripuram Golden Temple (Sri Narayani Peedam) is located approximately 9 km from VIT Vellore campus and is one of the major attractions in the region.
+
+Vellore city has shopping malls, restaurants, cinemas, and all urban facilities that students can access during outpass/holiday periods.
+
+VIT Vellore is approximately 130-140 km from Chennai city by road (about 2.5-3 hours by bus or train).
+
+The Katpadi Junction railway station (Vellore Katpadi) is approximately 5 km from VIT campus and connects to Chennai, Bangalore, and other major cities.
+
+Regular bus services connect Vellore bus stand (Vellore CMBT / Mofussil bus stand) to all major cities in Tamil Nadu and neighboring states.
+
+The nearest international airport is Chennai International Airport (approximately 130 km). Bengaluru Kempegowda International Airport is approximately 210 km away.
+
+Within Vellore city, students can find shops, restaurants, cinemas, medical facilities, and various entertainment options.
+
+Popular places near VIT campus frequented by students include the markets near Katpadi, various restaurants on the Vellore-Katpadi road, and shopping areas in Vellore city.
+
+Auto-rickshaws and cabs (Ola, Uber) are available for transport within Vellore city.
+
+
+=========================================================================
+SECTION X: STUDENT WELFARE AND SUPPORT SYSTEMS
+=========================================================================
+
+--- X1: COUNSELLING DIVISION ---
+
+VIT Vellore has a Counselling Division that provides academic, personal, and psychological support to students.
+
+Every student at VIT Vellore is assigned a Faculty Advisor (also called mentor or counsellor) who is a faculty member responsible for guiding the student through academic and personal challenges.
+
+Students can meet their Faculty Advisor for guidance on academic performance, course selection, career advice, and personal issues.
+
+The Counselling Division organizes workshops on mental health, stress management, career development, and life skills.
+
+Students experiencing mental health challenges, depression, anxiety, homesickness, or other personal issues are encouraged to reach out to the Counselling Division confidentially.
+
+The counselling services are completely confidential and no information is shared without the student's consent (except in cases of safety concern).
+
+
+--- X2: DISABILITY SUPPORT (SASDAL) ---
+
+VIT Vellore has the Service and Support for Differently-Abled Learners (SASDAL) programme to provide accessibility support for differently-abled students.
+
+SASDAL provides academic accommodations, assistive technologies, accessible facilities, and personal support for students with physical, visual, auditory, or other disabilities.
+
+Separate toilets for differently-abled students are available in all hostels and the Administration Block.
+
+The library has dedicated resources for visually challenged students including Braille books, NVDA screen reader software, and audio books.
+
+
+--- X3: PROJECTS LAB ---
+
+VIT Vellore has a Projects Lab under the Office of Students' Welfare where student technical teams work on innovative projects.
+
+Team RoverX (space robotics team that won 1st position worldwide in the International Rover Design Challenge) is one of the teams working out of the Projects Lab.
+
+The Projects Lab provides workspace, tools, equipment, and faculty mentorship for student teams working on technical projects and competitions.
+
+
+--- X4: STUDENT COUNCIL AND PROGRAMME REPRESENTATIVES ---
+
+VIT Vellore has an elected Student Council that represents student interests to the management and administration.
+
+Programme Representatives (PRs) are elected student representatives for each programme (B.Tech CSE, B.Tech ECE, etc.) who act as a liaison between students and faculty.
+
+The Student Council organizes events, addresses student concerns, and contributes to campus governance.
+
+Student Council elections are held annually and are a democratic process where all students vote for their representatives.
+
+
+=========================================================================
+SECTION Y: IMPORTANT CONTACT NUMBERS AT VIT VELLORE
+=========================================================================
+
+Main VIT Vellore Office: +91-416-2202000 (general enquiries)
+
+Office of Students' Welfare: +91-416-2202200 / 2202202
+
+Email for Student Welfare Events: events.sw@vit.ac.in
+
+Men's Hostel Office: +91-416-220 2527 / 2524
+
+Ladies Hostel Office: +91-416-220 2710
+
+Men's Hostel Director (Dr. Mohanasundaram R): director.mh@vit.ac.in
+
+Ladies Hostel Director: director.lh@vit.ac.in
+
+Men's Hostel Chief Warden (Dr. Sathiavelu A): cw.mh@vit.ac.in
+
+Ladies Hostel Chief Warden (Dr. Mythili S): cw.lh@vit.ac.in
+
+Men's Hostel Warden – Discipline (Dr. Balamurugan J): warden.discipline@vit.ac.in
+
+Men's Hostel Warden – Attendance (Dr. Senthilnathan P): warden.attendance@vit.ac.in
+
+Men's Hostel Warden – Food (Dr. Calaivanane R): warden.food@vit.ac.in
+
+Men's Hostel Warden – Events (Dr. Karthikeyan J): warden.events@vit.ac.in
+
+Men's Hostel Administrative Officer (Mr. Kumaravel P): ao.mh@vit.ac.in, +91-416-220 2528
+
+SCOPE Dean (Dr. Jaisankar N): dean.scope@vit.ac.in, +91-416-2202811/2202812
+
+SELECT Dean (Dr. Kowsalya M): dean.select@vit.ac.in, +91-416-220 2360/2361
+
+SENSE Dean (Dr. Jasmin Pemeena Priyadarisini M): dean.sense@vit.ac.in, +91-9566656075
+
+SMEC Dean (Dr. Kuppan P): dean.smec@vit.ac.in, 0416-2202225/2202224
+
+Controller of Examinations: Available through CoE email contacts page on vit.ac.in
+
+Anti-Ragging Helpline (National): 1800-180-5522 (toll-free)
+
+Emergency (campus): Internal security lines available 24 hours at each hostel block
+
+Guest House Booking: guesthouse.vit.ac.in
+
+VIT Official Website: https://www.vit.ac.in
+
+VTOP Student Portal: https://vtop.vit.ac.in
+
+Events Portal: https://events.vit.ac.in
+
+VIT Riviera Official Site: https://riviera.vit.ac.in
+
+VIT GraVITas Official Site: https://gravitas.vit.ac.in
+
+VIT Alumni Association: https://www.vitaa.org
+
+
+=========================================================================
+SECTION Z: QUICK FACTS FOR NEW STUDENTS (FRESHERS GUIDE)
+=========================================================================
+
+VIT Vellore is located in Vellore, Tamil Nadu – 632 014. The campus is 372 acres in area.
+
+Freshers are allowed to report to the campus only between 9:00 AM and 6:00 PM on the day of joining.
+
+Upon joining, freshers must open a savings bank account at Indian Bank or City Union Bank (VIT Branch) for fee transactions.
+
+Hostel room allotment happens after tuition fee and hostel fee payment through the student portal.
+
+Hostel admission fee is non-refundable once a room is allotted.
+
+The hostel intime (curfew) is 9:30 PM. Being outside the hostel after curfew without permission is a disciplinary offence.
+
+Campus gate closes at approximately 8:30 PM. Students must return to campus before this time.
+
+A minimum of 75% attendance is mandatory in every course. Students below 75% attendance will be debarred from the FAT (final exam).
+
+Classes at VIT run from 8:00 AM to 5:00 PM (some labs up to 7:00 PM) on weekdays and sometimes on Saturdays.
+
+Courses and timetables are registered through the FFCS system on VTOP. Students choose their own slots and faculty.
+
+Two mid-semester tests (CAT 1 and CAT 2) and one final exam (FAT) are held per course per semester.
+
+Students must wear ID cards visibly at all times on campus.
+
+Smoking, alcohol, and drugs are strictly prohibited on campus and in hostels. Violations lead to expulsion.
+
+Ragging is strictly prohibited and leads to expulsion and criminal prosecution.
+
+Students wanting to join clubs must go through the recruitment process (MCQ test, group discussion, task, personal interview – 2 to 5 rounds).
+
+Three multi-cuisine canteens serve food across campus. Hostel dining starts at 7:00 AM.
+
+Night canteens in hostels operate from 10:30 PM to 12:30 AM.
+
+The VIT library has over 2,50,000 books and 16,000+ e-journals. Books can be borrowed for 14 days and renewed for another 14 days.
+
+Sri Narayani Hospital manages the 24-hour Health Centre on campus in the A.L. Mudaliar Block.
+
+The annual cultural fest is Riviera (February) and the tech fest is GraVITas (September-October).
+
+V-Mart is the on-campus shopping mall for student essentials.
+
+There are ~8 ATMs, Indian Bank and City Union Bank branches within the campus.
+
+For any grievance, students can approach: Faculty Advisor → School Dean → Student Grievance Redressal Committee (SGRC) → VIT Management.
+
+=========================================================================
+END OF VIT VELLORE FINAL COMPREHENSIVE SUPPLEMENT
+Source: vit.ac.in + verified data | Compiled: March 2026
+=========================================================================
